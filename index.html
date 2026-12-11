@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- スタート画面（街・ダンジョン選択） -->
+    <div id="start-screen" class="container">
+        <h1 class="title">Wordry</h1>
+        
+        <!-- 街でのステータス表示 -->
+        <div class="town-status">
+            <span>Lv.<span id="start-lv">1</span></span>
+            <span>EXP: <span id="start-exp">0</span></span>
+        </div>
+
+        <p class="start-desc">挑む迷宮を選択せよ</p>
+        
+        <!-- ダンジョン一覧（script.jsでJSONから自動生成されます） -->
+        <div id="dungeon-list" class="dungeon-list"></div>
+
+        <!-- データ初期化ボタン -->
+        <button id="btn-reset-save" class="btn-reset">セーブデータを初期化</button>
+    </div>
+
+    <!-- ゲーム画面（戦闘） -->
+    <div id="game-screen" class="container hidden">
+        <h1 class="title">Wordry</h1>
+
+        <!-- 戦闘中のステータス表示 -->
+        <div class="status-panel">
+            <div class="lv-display">Lv.<span id="player-lv">1</span></div>
+            <div class="floor-display">B<span id="current-floor">1</span>F</div>
+            <div class="hp-display">HP: <span id="player-hp">6</span>/<span id="max-hp">6</span></div>
+            <div class="mp-display">MP: <span id="player-mp">3</span>/<span id="max-mp">3</span></div>
+        </div>
+
+        <!-- 戦闘ログ -->
+        <div id="battle-log" class="battle-log"></div>
+        
+        <!-- 単語表示 -->
+        <div id="word-display" class="word-display"></div>
+
+        <!-- キーボード（script.jsでA〜Zが自動挿入されます） -->
+        <div id="keyboard" class="keyboard"></div>
+
+        <!-- 魔法パネル（キーボードの下に独立して配置） -->
+        <div class="magic-panel">
+            <button id="btn-heal" class="magic-btn heal">ヒール<br>(1MP)</button>
+            <button id="btn-reveal" class="magic-btn reveal">リヴィール<br>(2MP)</button>
+            <button id="btn-erase" class="magic-btn erase">未修得<br>(Lv3)</button>
+        </div>
+
+        <!-- 次へ / 帰還ボタン -->
+        <button id="action-btn" class="btn-action hidden"></button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

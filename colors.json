@@ -1,0 +1,22 @@
+[
+  { "word": "RED", "jpn": "赤" },
+  { "word": "BLUE", "jpn": "青" },
+  { "word": "YELLOW", "jpn": "黄" },
+  { "word": "GREEN", "jpn": "緑" },
+  { "word": "ORANGE", "jpn": "オレンジ" },
+  { "word": "PURPLE", "jpn": "紫" },
+  { "word": "PINK", "jpn": "ピンク" },
+  { "word": "BROWN", "jpn": "茶色" },
+  { "word": "BLACK", "jpn": "黒" },
+  { "word": "WHITE", "jpn": "白" },
+  { "word": "GRAY", "jpn": "灰色" },
+  { "word": "GOLD", "jpn": "金色" },
+  { "word": "SILVER", "jpn": "銀色" },
+  { "word": "NAVY", "jpn": "紺色" },
+  { "word": "BEIGE", "jpn": "ベージュ" },
+  { "word": "TURQUOISE", "jpn": "ターコイズブルー" },
+  { "word": "TEAL", "jpn": "青緑" },
+  { "word": "MAROON", "jpn": "えんじ色" },
+  { "word": "LIME", "jpn": "ライムグリーン" },
+  { "word": "IVORY", "jpn": "アイボリー" }
+]
