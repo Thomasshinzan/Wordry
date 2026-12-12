@@ -1,122 +1,4516 @@
 {
-  "color_pit": {
-    "name": "Color Pit",
-    "desc": "色",
-    "maxFloors": 3,
-    "words": [
-      { "word": "RED", "jpn": "赤" },
-  { "word": "BLUE", "jpn": "青" },
-  { "word": "YELLOW", "jpn": "黄" },
-  { "word": "GREEN", "jpn": "緑" },
-  { "word": "ORANGE", "jpn": "オレンジ" },
-  { "word": "PURPLE", "jpn": "紫" },
-  { "word": "PINK", "jpn": "ピンク" },
-  { "word": "BROWN", "jpn": "茶色" },
-  { "word": "BLACK", "jpn": "黒" },
-  { "word": "WHITE", "jpn": "白" },
-  { "word": "GRAY", "jpn": "灰色" },
-  { "word": "GOLD", "jpn": "金色" },
-  { "word": "SILVER", "jpn": "銀色" },
-  { "word": "NAVY", "jpn": "紺色" },
-  { "word": "BEIGE", "jpn": "ベージュ" },
-  { "word": "TURQUOISE", "jpn": "ターコイズブルー" },
-  { "word": "TEAL", "jpn": "青緑" },
-  { "word": "MAROON", "jpn": "えんじ色" },
-  { "word": "LIME", "jpn": "ライムグリーン" },
-  { "word": "IVORY", "jpn": "アイボリー" }
-    ]
-  },
-  "zoongeon": {
-    "name": "Zoongeon",
-    "desc": "動物",
-    "maxFloors": 6,
-    "words": [
-      { "word": "DOG", "jpn": "犬" },
-  { "word": "CAT", "jpn": "猫" },
-  { "word": "ELEPHANT", "jpn": "象" },
-  { "word": "LION", "jpn": "ライオン" },
-  { "word": "TIGER", "jpn": "トラ" },
-  { "word": "BEAR", "jpn": "クマ" },
-  { "word": "WOLF", "jpn": "オオカミ" },
-  { "word": "FOX", "jpn": "キツネ" },
-  { "word": "RABBIT", "jpn": "ウサギ" },
-  { "word": "DEER", "jpn": "シカ" },
-  { "word": "HORSE", "jpn": "馬" },
-  { "word": "COW", "jpn": "牛" },
-  { "word": "PIG", "jpn": "豚" },
-  { "word": "SHEEP", "jpn": "羊" },
-  { "word": "GOAT", "jpn": "ヤギ" },
-  { "word": "MONKEY", "jpn": "サル" },
-  { "word": "GORILLA", "jpn": "ゴリラ" },
-  { "word": "GIRAFFE", "jpn": "キリン" },
-  { "word": "ZEBRA", "jpn": "シマウマ" },
-  { "word": "KANGAROO", "jpn": "カンガルー" },
-  { "word": "PANDA", "jpn": "パンダ" },
-  { "word": "KOALA", "jpn": "コアラ" },
-  { "word": "SQUIRREL", "jpn": "リス" },
-  { "word": "HEDGEHOG", "jpn": "ハリネズミ" },
-  { "word": "DOLPHIN", "jpn": "イルカ" },
-  { "word": "WHALE", "jpn": "クジラ" },
-  { "word": "SHARK", "jpn": "サメ" },
-  { "word": "EAGLE", "jpn": "ワシ" },
-  { "word": "OWL", "jpn": "フクロウ" },
-  { "word": "PENGUIN", "jpn": "ペンギン" }
-]
-  },
-  "foodoom": {
-    "name": "Foodoom",
-    "desc": "食べ物",
-    "maxFloors": 9,
-    "words": 
-  [
-  { "word": "APPLE", "jpn": "りんご" },
-  { "word": "BANANA", "jpn": "バナナ" },
-  { "word": "ORANGE", "jpn": "オレンジ" },
-  { "word": "GRAPE", "jpn": "ぶどう" },
-  { "word": "STRAWBERRY", "jpn": "いちご" },
-  { "word": "WATERMELON", "jpn": "すいか" },
-  { "word": "PEACH", "jpn": "もも" },
-  { "word": "PEAR", "jpn": "梨" },
-  { "word": "PINEAPPLE", "jpn": "パイナップル" },
-  { "word": "LEMON", "jpn": "レモン" },
-  { "word": "TOMATO", "jpn": "トマト" },
-  { "word": "POTATO", "jpn": "じゃがいも" },
-  { "word": "CARROT", "jpn": "にんじん" },
-  { "word": "ONION", "jpn": "玉ねぎ" },
-  { "word": "CUCUMBER", "jpn": "きゅうり" },
-  { "word": "CABBAGE", "jpn": "キャベツ" },
-  { "word": "LETTUCE", "jpn": "レタス" },
-  { "word": "CORN", "jpn": "とうもろこし" },
-  { "word": "MUSHROOM", "jpn": "きのこ" },
-  { "word": "PUMPKIN", "jpn": "かぼちゃ" },
-  { "word": "BREAD", "jpn": "パン" },
-  { "word": "RICE", "jpn": "ご飯" },
-  { "word": "NOODLES", "jpn": "麺" },
-  { "word": "PIZZA", "jpn": "ピザ" },
-  { "word": "HAMBURGER", "jpn": "ハンバーガー" },
-  { "word": "SANDWICH", "jpn": "サンドイッチ" },
-  { "word": "SALAD", "jpn": "サラダ" },
-  { "word": "SOUP", "jpn": "スープ" },
-  { "word": "CHEESE", "jpn": "チーズ" },
-  { "word": "EGG", "jpn": "卵" },
-  { "word": "CHICKEN", "jpn": "鶏肉" },
-  { "word": "BEEF", "jpn": "牛肉" },
-  { "word": "PORK", "jpn": "豚肉" },
-  { "word": "FISH", "jpn": "魚" },
-  { "word": "SHRIMP", "jpn": "えび" },
-  { "word": "CAKE", "jpn": "ケーキ" },
-  { "word": "COOKIE", "jpn": "クッキー" },
-  { "word": "ICE CREAM", "jpn": "アイスクリーム" },
-  { "word": "CHOCOLATE", "jpn": "チョコレート" },
-  { "word": "YOGURT", "jpn": "ヨーグルト" }
-]
-      },
-    "crazy_safari": {
-    "name": "Crazy Safari",
-    "desc": "色＋動物のキメラ",
-    "maxFloors": 9,
-    "type": "combo",
-    "sources": ["color_pit", "zoongeon"]
-  }
-  
+  "words": [
+    {
+      "word": "ACCOUNT",
+      "jpn": "口座・説明",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ACT",
+      "jpn": "行為",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ADDITION",
+      "jpn": "追加・足し算",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ADJUSTMENT",
+      "jpn": "調整",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ADVERTISEMENT",
+      "jpn": "広告",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "AGREEMENT",
+      "jpn": "合意",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "AIR",
+      "jpn": "空気",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "AMOUNT",
+      "jpn": "量",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "AMUSEMENT",
+      "jpn": "楽しみ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ANIMAL",
+      "jpn": "動物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ANSWER",
+      "jpn": "答え",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "APPARATUS",
+      "jpn": "装置",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "APPROVAL",
+      "jpn": "承認",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ARGUMENT",
+      "jpn": "議論",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ART",
+      "jpn": "芸術",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ATTACK",
+      "jpn": "攻撃",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ATTEMPT",
+      "jpn": "試み",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ATTENTION",
+      "jpn": "注意",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ATTRACTION",
+      "jpn": "魅力・引力",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "AUTHORITY",
+      "jpn": "権威",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BACK",
+      "jpn": "背中・後ろ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BALANCE",
+      "jpn": "バランス",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BASE",
+      "jpn": "基礎",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BEHAVIOR",
+      "jpn": "行動",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BELIEF",
+      "jpn": "信念",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BIRTH",
+      "jpn": "誕生",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BIT",
+      "jpn": "少し",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BITE",
+      "jpn": "噛むこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BLOOD",
+      "jpn": "血",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BLOW",
+      "jpn": "打撃",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BODY",
+      "jpn": "体",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BRASS",
+      "jpn": "真鍮",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BREAD",
+      "jpn": "パン",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BREATH",
+      "jpn": "息",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BROTHER",
+      "jpn": "兄弟",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BUILDING",
+      "jpn": "建物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BURN",
+      "jpn": "やけど",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BURST",
+      "jpn": "破裂",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BUSINESS",
+      "jpn": "仕事・商売",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "BUTTER",
+      "jpn": "バター",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CANVAS",
+      "jpn": "帆布・画布",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CARE",
+      "jpn": "世話・注意",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CAUSE",
+      "jpn": "原因",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CHALK",
+      "jpn": "チョーク",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CHANCE",
+      "jpn": "機会",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CHANGE",
+      "jpn": "変化",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CLOTH",
+      "jpn": "布",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COAL",
+      "jpn": "石炭",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COLOR",
+      "jpn": "色",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COMFORT",
+      "jpn": "快適さ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COMMITTEE",
+      "jpn": "委員会",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COMPANY",
+      "jpn": "会社・仲間",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COMPARISON",
+      "jpn": "比較",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COMPETITION",
+      "jpn": "競争",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CONDITION",
+      "jpn": "状態・条件",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CONNECTION",
+      "jpn": "つながり",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CONTROL",
+      "jpn": "支配・制御",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COOK",
+      "jpn": "料理人",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COPPER",
+      "jpn": "銅",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COPY",
+      "jpn": "写し",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CORK",
+      "jpn": "コルク",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COTTON",
+      "jpn": "綿",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COUGH",
+      "jpn": "咳",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COUNTRY",
+      "jpn": "国・田舎",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "COVER",
+      "jpn": "覆い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CRACK",
+      "jpn": "ひび",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CREDIT",
+      "jpn": "信用",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CRIME",
+      "jpn": "犯罪",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CRUSH",
+      "jpn": "押しつぶすこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CRY",
+      "jpn": "叫び・泣くこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CURRENT",
+      "jpn": "流れ・電流",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "CURVE",
+      "jpn": "曲線",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DAMAGE",
+      "jpn": "損害",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DANGER",
+      "jpn": "危険",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DAUGHTER",
+      "jpn": "娘",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DAY",
+      "jpn": "日",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DEATH",
+      "jpn": "死",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DEBT",
+      "jpn": "借金",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DECISION",
+      "jpn": "決定",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DEGREE",
+      "jpn": "程度・度",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DESIGN",
+      "jpn": "設計・デザイン",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DESIRE",
+      "jpn": "欲望",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DESTRUCTION",
+      "jpn": "破壊",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DETAIL",
+      "jpn": "詳細",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DEVELOPMENT",
+      "jpn": "発達・開発",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DIGESTION",
+      "jpn": "消化",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DIRECTION",
+      "jpn": "方向",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISCOVERY",
+      "jpn": "発見",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISCUSSION",
+      "jpn": "議論",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISEASE",
+      "jpn": "病気",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISGUST",
+      "jpn": "嫌悪",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISTANCE",
+      "jpn": "距離",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DISTRIBUTION",
+      "jpn": "分配",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DIVISION",
+      "jpn": "分割・割り算",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DOUBT",
+      "jpn": "疑い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DRINK",
+      "jpn": "飲み物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DRIVING",
+      "jpn": "運転",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "DUST",
+      "jpn": "ほこり",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EARTH",
+      "jpn": "地球・土",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EDGE",
+      "jpn": "端",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EDUCATION",
+      "jpn": "教育",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EFFECT",
+      "jpn": "効果",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "END",
+      "jpn": "終わり",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ERROR",
+      "jpn": "誤り",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EVENT",
+      "jpn": "出来事",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXAMPLE",
+      "jpn": "例",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXCHANGE",
+      "jpn": "交換",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXISTENCE",
+      "jpn": "存在",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXPANSION",
+      "jpn": "拡大",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXPERIENCE",
+      "jpn": "経験",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "EXPERT",
+      "jpn": "専門家",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FACT",
+      "jpn": "事実",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FALL",
+      "jpn": "落下・秋",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FAMILY",
+      "jpn": "家族",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FATHER",
+      "jpn": "父",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FEAR",
+      "jpn": "恐れ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FEELING",
+      "jpn": "感情",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FICTION",
+      "jpn": "小説・作り話",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FIELD",
+      "jpn": "野原・分野",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FIGHT",
+      "jpn": "戦い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FIRE",
+      "jpn": "火",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FLAME",
+      "jpn": "炎",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FLIGHT",
+      "jpn": "飛行・逃亡",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FLOWER",
+      "jpn": "花",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FOLD",
+      "jpn": "折り目",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FOOD",
+      "jpn": "食べ物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FORCE",
+      "jpn": "力",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FORM",
+      "jpn": "形・形式",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FRIEND",
+      "jpn": "友達",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FRONT",
+      "jpn": "前",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "FRUIT",
+      "jpn": "果物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GLASS",
+      "jpn": "ガラス・コップ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GOLD",
+      "jpn": "金",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GOVERNMENT",
+      "jpn": "政府",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GRAIN",
+      "jpn": "穀物・粒",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GRASS",
+      "jpn": "草",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GRIP",
+      "jpn": "握ること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GROUP",
+      "jpn": "集団",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GROWTH",
+      "jpn": "成長",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "GUIDE",
+      "jpn": "案内人",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HARBOR",
+      "jpn": "港",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HARMONY",
+      "jpn": "調和",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HATE",
+      "jpn": "憎しみ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HEARING",
+      "jpn": "聴覚",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HEAT",
+      "jpn": "熱",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HELP",
+      "jpn": "助け",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HISTORY",
+      "jpn": "歴史",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HOLE",
+      "jpn": "穴",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HOPE",
+      "jpn": "希望",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HOUR",
+      "jpn": "時間",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "HUMOR",
+      "jpn": "ユーモア",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ICE",
+      "jpn": "氷",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "IDEA",
+      "jpn": "考え",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "IMPULSE",
+      "jpn": "衝動",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INCREASE",
+      "jpn": "増加",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INDUSTRY",
+      "jpn": "産業",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INK",
+      "jpn": "インク",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INSECT",
+      "jpn": "昆虫",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INSTRUMENT",
+      "jpn": "道具・楽器",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INSURANCE",
+      "jpn": "保険",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INTEREST",
+      "jpn": "興味・利息",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "INVENTION",
+      "jpn": "発明",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "IRON",
+      "jpn": "鉄",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "JELLY",
+      "jpn": "ゼリー",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "JOIN",
+      "jpn": "結合",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "JOURNEY",
+      "jpn": "旅",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "JUDGE",
+      "jpn": "裁判官",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "JUMP",
+      "jpn": "跳躍",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "KICK",
+      "jpn": "蹴ること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "KISS",
+      "jpn": "キス",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "KNOWLEDGE",
+      "jpn": "知識",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LAND",
+      "jpn": "土地",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LANGUAGE",
+      "jpn": "言語",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LAUGH",
+      "jpn": "笑い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LAW",
+      "jpn": "法律",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LEAD",
+      "jpn": "鉛・先導",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LEARNING",
+      "jpn": "学習",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LEATHER",
+      "jpn": "革",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LETTER",
+      "jpn": "手紙・文字",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LEVEL",
+      "jpn": "水準",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LIFT",
+      "jpn": "持ち上げること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LIGHT",
+      "jpn": "光",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LIMIT",
+      "jpn": "限界",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LINEN",
+      "jpn": "亜麻布",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LIQUID",
+      "jpn": "液体",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LIST",
+      "jpn": "一覧",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LOOK",
+      "jpn": "見ること・外見",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LOSS",
+      "jpn": "損失",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "LOVE",
+      "jpn": "愛",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MACHINE",
+      "jpn": "機械",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MAN",
+      "jpn": "男・人",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MANAGER",
+      "jpn": "管理者",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MARK",
+      "jpn": "印",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MARKET",
+      "jpn": "市場",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MASS",
+      "jpn": "塊・質量",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MEAL",
+      "jpn": "食事",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MEASURE",
+      "jpn": "測定",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MEAT",
+      "jpn": "肉",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MEETING",
+      "jpn": "会議・出会い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MEMORY",
+      "jpn": "記憶",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "METAL",
+      "jpn": "金属",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MIDDLE",
+      "jpn": "真ん中",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MILK",
+      "jpn": "牛乳",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MIND",
+      "jpn": "心",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MINE",
+      "jpn": "鉱山",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MINUTE",
+      "jpn": "分",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MIST",
+      "jpn": "霧",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MONEY",
+      "jpn": "お金",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MONTH",
+      "jpn": "月",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MORNING",
+      "jpn": "朝",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MOTHER",
+      "jpn": "母",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MOTION",
+      "jpn": "運動",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MOUNTAIN",
+      "jpn": "山",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MOVE",
+      "jpn": "移動",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "MUSIC",
+      "jpn": "音楽",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NAME",
+      "jpn": "名前",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NATION",
+      "jpn": "国家",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NEED",
+      "jpn": "必要",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NEWS",
+      "jpn": "知らせ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NIGHT",
+      "jpn": "夜",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NOISE",
+      "jpn": "騒音",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NOTE",
+      "jpn": "メモ・音符",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "NUMBER",
+      "jpn": "数",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OBSERVATION",
+      "jpn": "観察",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OFFER",
+      "jpn": "申し出",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OIL",
+      "jpn": "油",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OPERATION",
+      "jpn": "手術・操作",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OPINION",
+      "jpn": "意見",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ORDER",
+      "jpn": "順序・命令",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ORGANIZATION",
+      "jpn": "組織",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ORNAMENT",
+      "jpn": "装飾",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "OWNER",
+      "jpn": "所有者",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PAGE",
+      "jpn": "ページ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PAIN",
+      "jpn": "痛み",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PAINT",
+      "jpn": "塗料",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PAPER",
+      "jpn": "紙",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PART",
+      "jpn": "部分",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PASTE",
+      "jpn": "のり・ペースト",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PAYMENT",
+      "jpn": "支払い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PEACE",
+      "jpn": "平和",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PERSON",
+      "jpn": "人",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PLACE",
+      "jpn": "場所",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PLANT",
+      "jpn": "植物・工場",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PLAY",
+      "jpn": "遊び・劇",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PLEASURE",
+      "jpn": "喜び",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POINT",
+      "jpn": "点",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POISON",
+      "jpn": "毒",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POLISH",
+      "jpn": "磨くこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PORTER",
+      "jpn": "運搬人",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POSITION",
+      "jpn": "位置・立場",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POWDER",
+      "jpn": "粉",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "POWER",
+      "jpn": "力",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PRICE",
+      "jpn": "価格",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PRINT",
+      "jpn": "印刷",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PROCESS",
+      "jpn": "過程",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PRODUCE",
+      "jpn": "農産物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PROFIT",
+      "jpn": "利益",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PROPERTY",
+      "jpn": "財産・性質",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PROSE",
+      "jpn": "散文",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PROTEST",
+      "jpn": "抗議",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PULL",
+      "jpn": "引くこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PUNISHMENT",
+      "jpn": "罰",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PURPOSE",
+      "jpn": "目的",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "PUSH",
+      "jpn": "押すこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "QUALITY",
+      "jpn": "質",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "QUESTION",
+      "jpn": "質問",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RAIN",
+      "jpn": "雨",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RANGE",
+      "jpn": "範囲",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RATE",
+      "jpn": "割合・速度",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RAY",
+      "jpn": "光線",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REACTION",
+      "jpn": "反応",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "READING",
+      "jpn": "読書",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REASON",
+      "jpn": "理由",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RECORD",
+      "jpn": "記録",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REGRET",
+      "jpn": "後悔",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RELATION",
+      "jpn": "関係",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RELIGION",
+      "jpn": "宗教",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REPRESENTATIVE",
+      "jpn": "代表",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REQUEST",
+      "jpn": "要求",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RESPECT",
+      "jpn": "尊敬",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REST",
+      "jpn": "休息・残り",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "REWARD",
+      "jpn": "報酬",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RHYTHM",
+      "jpn": "リズム",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RICE",
+      "jpn": "米",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RIVER",
+      "jpn": "川",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ROAD",
+      "jpn": "道",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ROLL",
+      "jpn": "巻くこと・名簿",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ROOM",
+      "jpn": "部屋",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RUB",
+      "jpn": "こすること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RULE",
+      "jpn": "規則",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "RUN",
+      "jpn": "走ること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SALT",
+      "jpn": "塩",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SAND",
+      "jpn": "砂",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SCALE",
+      "jpn": "尺度・はかり",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SCIENCE",
+      "jpn": "科学",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SEA",
+      "jpn": "海",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SEAT",
+      "jpn": "席",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SECRETARY",
+      "jpn": "秘書",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SELECTION",
+      "jpn": "選択",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SELF",
+      "jpn": "自己",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SENSE",
+      "jpn": "感覚・意味",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SERVANT",
+      "jpn": "召使い",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SEX",
+      "jpn": "性別",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SHADE",
+      "jpn": "陰",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SHAKE",
+      "jpn": "揺れ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SHAME",
+      "jpn": "恥",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SHOCK",
+      "jpn": "衝撃",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SIDE",
+      "jpn": "側",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SIGN",
+      "jpn": "標識・兆候",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SILK",
+      "jpn": "絹",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SILVER",
+      "jpn": "銀",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SISTER",
+      "jpn": "姉妹",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SIZE",
+      "jpn": "大きさ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SKY",
+      "jpn": "空",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SLEEP",
+      "jpn": "眠り",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SLIP",
+      "jpn": "滑ること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SLOPE",
+      "jpn": "坂",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SMASH",
+      "jpn": "粉砕",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SMELL",
+      "jpn": "におい",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SMILE",
+      "jpn": "微笑み",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SMOKE",
+      "jpn": "煙",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SNEEZE",
+      "jpn": "くしゃみ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SNOW",
+      "jpn": "雪",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SOAP",
+      "jpn": "石けん",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SOCIETY",
+      "jpn": "社会",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SON",
+      "jpn": "息子",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SONG",
+      "jpn": "歌",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SORT",
+      "jpn": "種類",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SOUND",
+      "jpn": "音",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SOUP",
+      "jpn": "スープ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SPACE",
+      "jpn": "空間",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STAGE",
+      "jpn": "舞台・段階",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "START",
+      "jpn": "開始",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STATEMENT",
+      "jpn": "声明",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STEAM",
+      "jpn": "蒸気",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STEEL",
+      "jpn": "鋼",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STEP",
+      "jpn": "一歩・段",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STITCH",
+      "jpn": "縫い目",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STONE",
+      "jpn": "石",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STOP",
+      "jpn": "停止",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STORY",
+      "jpn": "物語",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STRETCH",
+      "jpn": "伸ばすこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "STRUCTURE",
+      "jpn": "構造",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SUBSTANCE",
+      "jpn": "物質",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SUGAR",
+      "jpn": "砂糖",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SUGGESTION",
+      "jpn": "提案",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SUMMER",
+      "jpn": "夏",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SUPPORT",
+      "jpn": "支援",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SURPRISE",
+      "jpn": "驚き",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SWIM",
+      "jpn": "泳ぐこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "SYSTEM",
+      "jpn": "仕組み",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TALK",
+      "jpn": "話",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TASTE",
+      "jpn": "味",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TAX",
+      "jpn": "税金",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TEACHING",
+      "jpn": "教えること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TENDENCY",
+      "jpn": "傾向",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TEST",
+      "jpn": "試験",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "THEORY",
+      "jpn": "理論",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "THING",
+      "jpn": "物・事",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "THOUGHT",
+      "jpn": "考え",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "THUNDER",
+      "jpn": "雷",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TIME",
+      "jpn": "時間",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TIN",
+      "jpn": "すず",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TOP",
+      "jpn": "頂上",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TOUCH",
+      "jpn": "触れること",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TRADE",
+      "jpn": "貿易・商売",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TRANSPORT",
+      "jpn": "輸送",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TRICK",
+      "jpn": "いたずら・芸当",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TROUBLE",
+      "jpn": "面倒・問題",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TURN",
+      "jpn": "回転・順番",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "TWIST",
+      "jpn": "ねじれ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "UNIT",
+      "jpn": "単位",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "USE",
+      "jpn": "使用",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "VALUE",
+      "jpn": "価値",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "VERSE",
+      "jpn": "詩",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "VESSEL",
+      "jpn": "容器・船",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "VIEW",
+      "jpn": "眺め・見解",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "VOICE",
+      "jpn": "声",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WALK",
+      "jpn": "歩くこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WAR",
+      "jpn": "戦争",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WASH",
+      "jpn": "洗うこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WASTE",
+      "jpn": "無駄・廃棄物",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WATER",
+      "jpn": "水",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WAVE",
+      "jpn": "波",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WAX",
+      "jpn": "ろう",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WAY",
+      "jpn": "道・方法",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WEATHER",
+      "jpn": "天気",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WEEK",
+      "jpn": "週",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WEIGHT",
+      "jpn": "重さ",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WIND",
+      "jpn": "風",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WINE",
+      "jpn": "ワイン",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WINTER",
+      "jpn": "冬",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WOMAN",
+      "jpn": "女",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WOOD",
+      "jpn": "木材",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WOOL",
+      "jpn": "羊毛",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WORD",
+      "jpn": "単語",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WORK",
+      "jpn": "仕事",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WOUND",
+      "jpn": "傷",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "WRITING",
+      "jpn": "書くこと",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "YEAR",
+      "jpn": "年",
+      "pos": "noun",
+      "group": "general"
+    },
+    {
+      "word": "ANGLE",
+      "jpn": "角度",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ANT",
+      "jpn": "アリ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "APPLE",
+      "jpn": "りんご",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ARCH",
+      "jpn": "アーチ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ARM",
+      "jpn": "腕",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ARMY",
+      "jpn": "軍隊",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BABY",
+      "jpn": "赤ちゃん",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BAG",
+      "jpn": "かばん",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BALL",
+      "jpn": "ボール",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BAND",
+      "jpn": "帯・楽団",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BASIN",
+      "jpn": "たらい・盆地",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BASKET",
+      "jpn": "かご",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BATH",
+      "jpn": "風呂",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BED",
+      "jpn": "ベッド",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BEE",
+      "jpn": "ハチ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BELL",
+      "jpn": "鐘",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BERRY",
+      "jpn": "ベリー",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BIRD",
+      "jpn": "鳥",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BLADE",
+      "jpn": "刃",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOARD",
+      "jpn": "板",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOAT",
+      "jpn": "船",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BONE",
+      "jpn": "骨",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOOK",
+      "jpn": "本",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOOT",
+      "jpn": "ブーツ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOTTLE",
+      "jpn": "瓶",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOX",
+      "jpn": "箱",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BOY",
+      "jpn": "少年",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRAIN",
+      "jpn": "脳",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRAKE",
+      "jpn": "ブレーキ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRANCH",
+      "jpn": "枝",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRICK",
+      "jpn": "れんが",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRIDGE",
+      "jpn": "橋",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BRUSH",
+      "jpn": "ブラシ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BUCKET",
+      "jpn": "バケツ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BULB",
+      "jpn": "電球・球根",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "BUTTON",
+      "jpn": "ボタン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CAKE",
+      "jpn": "ケーキ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CAMERA",
+      "jpn": "カメラ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CARD",
+      "jpn": "カード",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CART",
+      "jpn": "荷車",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CARRIAGE",
+      "jpn": "馬車",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CAT",
+      "jpn": "猫",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CHAIN",
+      "jpn": "鎖",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CHEESE",
+      "jpn": "チーズ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CHEST",
+      "jpn": "胸・箱",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CHIN",
+      "jpn": "あご",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CHURCH",
+      "jpn": "教会",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CIRCLE",
+      "jpn": "円",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CLOCK",
+      "jpn": "時計",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CLOUD",
+      "jpn": "雲",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "COAT",
+      "jpn": "コート",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "COLLAR",
+      "jpn": "襟",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "COMB",
+      "jpn": "くし",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CORD",
+      "jpn": "ひも",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "COW",
+      "jpn": "牛",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CUP",
+      "jpn": "カップ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CURTAIN",
+      "jpn": "カーテン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "CUSHION",
+      "jpn": "クッション",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DOG",
+      "jpn": "犬",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DOOR",
+      "jpn": "ドア",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DRAIN",
+      "jpn": "排水溝",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DRAWER",
+      "jpn": "引き出し",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DRESS",
+      "jpn": "ドレス・服",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "DROP",
+      "jpn": "しずく",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "EAR",
+      "jpn": "耳",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "EGG",
+      "jpn": "卵",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ENGINE",
+      "jpn": "エンジン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "EYE",
+      "jpn": "目",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FACE",
+      "jpn": "顔",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FARM",
+      "jpn": "農場",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FEATHER",
+      "jpn": "羽",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FINGER",
+      "jpn": "指",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FISH",
+      "jpn": "魚",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FLAG",
+      "jpn": "旗",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FLOOR",
+      "jpn": "床・階",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FLY",
+      "jpn": "ハエ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FOOT",
+      "jpn": "足",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FORK",
+      "jpn": "フォーク",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FOWL",
+      "jpn": "家禽",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "FRAME",
+      "jpn": "枠",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "GARDEN",
+      "jpn": "庭",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "GIRL",
+      "jpn": "少女",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "GLOVE",
+      "jpn": "手袋",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "GOAT",
+      "jpn": "ヤギ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "GUN",
+      "jpn": "銃",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HAIR",
+      "jpn": "髪",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HAMMER",
+      "jpn": "ハンマー",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HAND",
+      "jpn": "手",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HAT",
+      "jpn": "帽子",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HEAD",
+      "jpn": "頭",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HEART",
+      "jpn": "心臓・心",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HOOK",
+      "jpn": "フック",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HORN",
+      "jpn": "角",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HORSE",
+      "jpn": "馬",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HOSPITAL",
+      "jpn": "病院",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "HOUSE",
+      "jpn": "家",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ISLAND",
+      "jpn": "島",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "JEWEL",
+      "jpn": "宝石",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "KETTLE",
+      "jpn": "やかん",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "KEY",
+      "jpn": "鍵",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "KNEE",
+      "jpn": "膝",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "KNIFE",
+      "jpn": "ナイフ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "KNOT",
+      "jpn": "結び目",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LEAF",
+      "jpn": "葉",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LEG",
+      "jpn": "脚",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LIBRARY",
+      "jpn": "図書館",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LINE",
+      "jpn": "線",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LIP",
+      "jpn": "唇",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "LOCK",
+      "jpn": "錠",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MAP",
+      "jpn": "地図",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MATCH",
+      "jpn": "マッチ・試合",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MONKEY",
+      "jpn": "サル",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MOON",
+      "jpn": "月",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MOUTH",
+      "jpn": "口",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "MUSCLE",
+      "jpn": "筋肉",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NAIL",
+      "jpn": "爪・釘",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NECK",
+      "jpn": "首",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NEEDLE",
+      "jpn": "針",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NERVE",
+      "jpn": "神経",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NET",
+      "jpn": "網",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NOSE",
+      "jpn": "鼻",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "NUT",
+      "jpn": "木の実・ナット",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "OFFICE",
+      "jpn": "事務所",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ORANGE",
+      "jpn": "オレンジ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "OVEN",
+      "jpn": "オーブン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PARCEL",
+      "jpn": "小包",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PEN",
+      "jpn": "ペン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PENCIL",
+      "jpn": "鉛筆",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PICTURE",
+      "jpn": "絵・写真",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PIG",
+      "jpn": "豚",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PIN",
+      "jpn": "ピン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PIPE",
+      "jpn": "管・パイプ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PLANE",
+      "jpn": "飛行機・平面",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PLATE",
+      "jpn": "皿",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PLOW",
+      "jpn": "鋤",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "POCKET",
+      "jpn": "ポケット",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "POT",
+      "jpn": "鍋・壺",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "POTATO",
+      "jpn": "じゃがいも",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PRISON",
+      "jpn": "刑務所",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "PUMP",
+      "jpn": "ポンプ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "RAIL",
+      "jpn": "レール",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "RAT",
+      "jpn": "ネズミ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "RECEIPT",
+      "jpn": "領収書",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "RING",
+      "jpn": "指輪・輪",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ROD",
+      "jpn": "棒",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ROOF",
+      "jpn": "屋根",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ROOT",
+      "jpn": "根",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SAIL",
+      "jpn": "帆",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SCHOOL",
+      "jpn": "学校",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SCISSORS",
+      "jpn": "はさみ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SCREW",
+      "jpn": "ねじ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SEED",
+      "jpn": "種",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SHEEP",
+      "jpn": "羊",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SHELF",
+      "jpn": "棚",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SHIP",
+      "jpn": "船",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SHIRT",
+      "jpn": "シャツ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SHOE",
+      "jpn": "靴",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SKIN",
+      "jpn": "皮膚",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SKIRT",
+      "jpn": "スカート",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SNAKE",
+      "jpn": "ヘビ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SOCK",
+      "jpn": "靴下",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SPADE",
+      "jpn": "シャベル",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SPONGE",
+      "jpn": "スポンジ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SPOON",
+      "jpn": "スプーン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SPRING",
+      "jpn": "春・泉・ばね",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SQUARE",
+      "jpn": "四角・広場",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STAMP",
+      "jpn": "切手・スタンプ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STAR",
+      "jpn": "星",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STATION",
+      "jpn": "駅",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STEM",
+      "jpn": "茎",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STICK",
+      "jpn": "棒",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STOCKING",
+      "jpn": "ストッキング",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STOMACH",
+      "jpn": "胃・腹",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STORE",
+      "jpn": "店",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "STREET",
+      "jpn": "通り",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "SUN",
+      "jpn": "太陽",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TABLE",
+      "jpn": "テーブル・表",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TAIL",
+      "jpn": "尾",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "THREAD",
+      "jpn": "糸",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "THROAT",
+      "jpn": "喉",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "THUMB",
+      "jpn": "親指",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TICKET",
+      "jpn": "切符",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TOE",
+      "jpn": "足の指",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TONGUE",
+      "jpn": "舌",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TOOTH",
+      "jpn": "歯",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TOWN",
+      "jpn": "町",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TRAIN",
+      "jpn": "列車",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TRAY",
+      "jpn": "盆",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TREE",
+      "jpn": "木",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "TROUSERS",
+      "jpn": "ズボン",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "UMBRELLA",
+      "jpn": "傘",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WALL",
+      "jpn": "壁",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WATCH",
+      "jpn": "腕時計",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WHEEL",
+      "jpn": "車輪",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WHIP",
+      "jpn": "鞭",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WHISTLE",
+      "jpn": "笛",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WINDOW",
+      "jpn": "窓",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WING",
+      "jpn": "翼",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WIRE",
+      "jpn": "針金",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "WORM",
+      "jpn": "虫・ミミズ",
+      "pos": "noun",
+      "group": "picturable"
+    },
+    {
+      "word": "ABLE",
+      "jpn": "できる",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "ACID",
+      "jpn": "酸っぱい・酸",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "ANGRY",
+      "jpn": "怒った",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "AUTOMATIC",
+      "jpn": "自動の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BEAUTIFUL",
+      "jpn": "美しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BLACK",
+      "jpn": "黒い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BOILING",
+      "jpn": "沸騰した",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BRIGHT",
+      "jpn": "明るい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BROKEN",
+      "jpn": "壊れた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "BROWN",
+      "jpn": "茶色の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CHEAP",
+      "jpn": "安い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CHEMICAL",
+      "jpn": "化学の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CHIEF",
+      "jpn": "主な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CLEAN",
+      "jpn": "きれいな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CLEAR",
+      "jpn": "明らかな・澄んだ",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "COMMON",
+      "jpn": "共通の・普通の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "COMPLEX",
+      "jpn": "複雑な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CONSCIOUS",
+      "jpn": "意識のある",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "CUT",
+      "jpn": "切れた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "DEEP",
+      "jpn": "深い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "DEPENDENT",
+      "jpn": "依存した",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "EARLY",
+      "jpn": "早い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "ELASTIC",
+      "jpn": "弾力のある",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "ELECTRIC",
+      "jpn": "電気の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "EQUAL",
+      "jpn": "等しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FAT",
+      "jpn": "太った",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FERTILE",
+      "jpn": "肥えた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FIRST",
+      "jpn": "最初の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FIXED",
+      "jpn": "固定した",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FLAT",
+      "jpn": "平らな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FREE",
+      "jpn": "自由な・無料の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FREQUENT",
+      "jpn": "頻繁な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "FULL",
+      "jpn": "いっぱいの",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "GENERAL",
+      "jpn": "一般の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "GOOD",
+      "jpn": "良い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "GREAT",
+      "jpn": "偉大な・大きな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "GRAY",
+      "jpn": "灰色の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HANGING",
+      "jpn": "ぶら下がった",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HAPPY",
+      "jpn": "幸せな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HARD",
+      "jpn": "硬い・難しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HEALTHY",
+      "jpn": "健康な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HIGH",
+      "jpn": "高い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "HOLLOW",
+      "jpn": "空洞の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "IMPORTANT",
+      "jpn": "重要な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "KIND",
+      "jpn": "親切な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "LIKE",
+      "jpn": "似た",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "LIVING",
+      "jpn": "生きている",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "LONG",
+      "jpn": "長い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "MALE",
+      "jpn": "男性の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "MARRIED",
+      "jpn": "結婚した",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "MATERIAL",
+      "jpn": "物質的な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "MEDICAL",
+      "jpn": "医療の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "MILITARY",
+      "jpn": "軍の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "NATURAL",
+      "jpn": "自然な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "NECESSARY",
+      "jpn": "必要な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "NEW",
+      "jpn": "新しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "NORMAL",
+      "jpn": "普通の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "OPEN",
+      "jpn": "開いた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PARALLEL",
+      "jpn": "平行な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PAST",
+      "jpn": "過去の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PHYSICAL",
+      "jpn": "身体の・物理の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "POLITICAL",
+      "jpn": "政治の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "POOR",
+      "jpn": "貧しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "POSSIBLE",
+      "jpn": "可能な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PRESENT",
+      "jpn": "現在の・出席した",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PRIVATE",
+      "jpn": "私的な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "PROBABLE",
+      "jpn": "ありそうな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "QUICK",
+      "jpn": "速い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "QUIET",
+      "jpn": "静かな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "READY",
+      "jpn": "準備できた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "RED",
+      "jpn": "赤い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "REGULAR",
+      "jpn": "規則正しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "RESPONSIBLE",
+      "jpn": "責任のある",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "RIGHT",
+      "jpn": "正しい・右の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "ROUND",
+      "jpn": "丸い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SAME",
+      "jpn": "同じ",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SECOND",
+      "jpn": "2番目の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SEPARATE",
+      "jpn": "別々の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SERIOUS",
+      "jpn": "真剣な・深刻な",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SHARP",
+      "jpn": "鋭い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SMOOTH",
+      "jpn": "滑らかな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "STICKY",
+      "jpn": "べたつく",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "STIFF",
+      "jpn": "硬い・堅い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "STRAIGHT",
+      "jpn": "まっすぐな",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "STRONG",
+      "jpn": "強い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SUDDEN",
+      "jpn": "突然の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "SWEET",
+      "jpn": "甘い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "TALL",
+      "jpn": "背が高い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "THICK",
+      "jpn": "厚い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "TIGHT",
+      "jpn": "きつい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "TIRED",
+      "jpn": "疲れた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "TRUE",
+      "jpn": "本当の",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "VIOLENT",
+      "jpn": "激しい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "WAITING",
+      "jpn": "待っている",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "WARM",
+      "jpn": "暖かい",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "WET",
+      "jpn": "濡れた",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "WIDE",
+      "jpn": "広い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "WISE",
+      "jpn": "賢い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "YELLOW",
+      "jpn": "黄色い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "YOUNG",
+      "jpn": "若い",
+      "pos": "adjective",
+      "group": "quality"
+    },
+    {
+      "word": "AWAKE",
+      "jpn": "目覚めた",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "BAD",
+      "jpn": "悪い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "BENT",
+      "jpn": "曲がった",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "BITTER",
+      "jpn": "苦い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "BLUE",
+      "jpn": "青い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "CERTAIN",
+      "jpn": "確かな",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "COLD",
+      "jpn": "冷たい・寒い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "COMPLETE",
+      "jpn": "完全な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "CRUEL",
+      "jpn": "残酷な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DARK",
+      "jpn": "暗い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DEAD",
+      "jpn": "死んだ",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DEAR",
+      "jpn": "親愛なる・高価な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DELICATE",
+      "jpn": "繊細な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DIFFERENT",
+      "jpn": "異なる",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DIRTY",
+      "jpn": "汚い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "DRY",
+      "jpn": "乾いた",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "FALSE",
+      "jpn": "偽の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "FEEBLE",
+      "jpn": "弱々しい",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "FEMALE",
+      "jpn": "女性の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "FOOLISH",
+      "jpn": "愚かな",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "FUTURE",
+      "jpn": "未来の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "GREEN",
+      "jpn": "緑の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "ILL",
+      "jpn": "病気の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LAST",
+      "jpn": "最後の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LATE",
+      "jpn": "遅い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LEFT",
+      "jpn": "左の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LOOSE",
+      "jpn": "緩い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LOUD",
+      "jpn": "うるさい",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "LOW",
+      "jpn": "低い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "MIXED",
+      "jpn": "混ざった",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "NARROW",
+      "jpn": "狭い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "OLD",
+      "jpn": "古い・年老いた",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "OPPOSITE",
+      "jpn": "反対の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "PUBLIC",
+      "jpn": "公共の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "ROUGH",
+      "jpn": "粗い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SAD",
+      "jpn": "悲しい",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SAFE",
+      "jpn": "安全な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SECRET",
+      "jpn": "秘密の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SHORT",
+      "jpn": "短い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SHUT",
+      "jpn": "閉じた",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SIMPLE",
+      "jpn": "単純な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SLOW",
+      "jpn": "遅い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SMALL",
+      "jpn": "小さい",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SOFT",
+      "jpn": "柔らかい",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SOLID",
+      "jpn": "固体の",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "SPECIAL",
+      "jpn": "特別な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "STRANGE",
+      "jpn": "奇妙な",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "THIN",
+      "jpn": "薄い・細い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "WHITE",
+      "jpn": "白い",
+      "pos": "adjective",
+      "group": "opposite"
+    },
+    {
+      "word": "WRONG",
+      "jpn": "間違った",
+      "pos": "adjective",
+      "group": "opposite"
+    }
+  ],
+  "dungeons": [
+    {
+      "id": "tutorial",
+      "name": "Tutorial",
+      "desc": "基礎英単語",
+      "maxFloors": 5,
+      "groups": [
+        "picturable",
+        "opposite"
+      ]
+    }
+  ]
 }

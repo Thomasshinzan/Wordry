@@ -2,41 +2,31 @@
 // クラス定義
 // ==========================================
 class Dungeon {
-    constructor(id, data, rawData) {
-        this.id = id;
+    constructor(data, pool) {
+        this.id = data.id;
         this.name = data.name;
         this.desc = data.desc;
         this.maxFloors = data.maxFloors;
-        this.type = data.type || "normal";
-        this.words = data.words || [];
-        this.sources = data.sources || [];
-        this.rawData = rawData; // combo生成用に全体データを保持
+        this.words = pool; // 出題プール（words.jsonの単語マスターから絞り込み済み）
+        this.queue = [];
+    }
+
+    // 探索開始時にプールをシャッフルし、重複なしで引く
+    resetQueue() {
+        this.queue = [...this.words];
+        for (let i = this.queue.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [this.queue[i], this.queue[j]] = [this.queue[j], this.queue[i]];
+        }
     }
 
     getRandomWord() {
-        if (this.type === "combo") {
-            // 指定された2つのダンジョンから単語を1つずつ抽出して合体させる
-            const list1 = this.rawData[this.sources[0]].words;
-            const list2 = this.rawData[this.sources[1]].words;
-            const w1 = list1[Math.floor(Math.random() * list1.length)];
-            const w2 = list2[Math.floor(Math.random() * list2.length)];
-            
-            return {
-                word: `${w1.word} ${w2.word}`, // 例: "BLUE TIGER" (スペース区切り)
-                jpn: `${w1.jpn}の${w2.jpn}`    // 例: "青のトラ"
-            };
-        } else {
-            // 通常のダンジョン
-            const randomIndex = Math.floor(Math.random() * this.words.length);
-            return this.words[randomIndex];
-        }
+        if (this.queue.length === 0) this.resetQueue();
+        return this.queue.pop();
     }
 
     getClearBonus() {
-        if (this.type === "combo") {
-            return this.maxFloors * 5; // 複合ダンジョンは特別ボーナス (階層×5)
-        }
-        return this.words.length; // 通常は単語リストの数
+        return this.maxFloors * 5; // 踏破ボーナスは階層×5（周回効率の逆転防止）
     }
 }
 
@@ -128,12 +118,17 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?" + new Date().getTime());
+        const response = await fetch("words.json?v=1");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
-        
-        for (const key in rawData) {
-            dungeons[key] = new Dungeon(key, rawData[key], rawData);
+
+        // 単語マスター（Basic English 750語）から、ダンジョン定義の条件でプールを作る
+        for (const def of rawData.dungeons) {
+            const pool = rawData.words.filter(w =>
+                (!def.groups || def.groups.includes(w.group)) &&
+                (!def.pos || def.pos.includes(w.pos))
+            );
+            dungeons[def.id] = new Dungeon(def, pool);
         }
         
         loadGame();
@@ -276,6 +271,7 @@ function startNewDungeon() {
     playerHP = maxHP;
     playerMP = maxMP;
     currentBattle = 1;
+    currentDungeon.resetQueue();
     battleLog.innerHTML = "";
     addLog(`【${currentDungeon.name} に入った】`, "system");
     addLog(`地下${currentDungeon.maxFloors}階のモンスターをすべて討伐せよ。`);
