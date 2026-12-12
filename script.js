@@ -132,7 +132,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=8");
+        const response = await fetch("words.json?v=9");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -248,6 +248,9 @@ function updateStatus() {
 }
 
 function updateWordDisplay() {
+    // 長い単語でもはみ出さないよう文字数でフォントサイズを調整
+    const len = currentWord.replace(/ /g, "").length;
+    wordDisplay.style.fontSize = `${Math.min(1.7, 16 / len)}rem`;
     wordDisplay.innerHTML = currentWord
         .split(" ") // 単語の区切り(スペース)で分割
         .map(word => {
