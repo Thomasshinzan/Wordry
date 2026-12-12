@@ -136,11 +136,21 @@ body {
 }
 
 .keyboard {
-    display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    display: flex;
+    flex-direction: column;
     gap: 0.4rem;
     margin-bottom: 1rem;
     width: 100%;
+}
+
+.keyboard-row {
+    display: flex;
+    gap: 0.4rem;
+    justify-content: center;
+}
+
+.keyboard-row .key-btn {
+    flex: 0 0 calc((100% - 9 * 0.4rem) / 10);
 }
 
 .key-btn {
@@ -149,7 +159,7 @@ body {
     font-weight: bold;
     width: 100%;
     aspect-ratio: 1 / 1;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     border-radius: 0.375rem;
     border: 1px solid #111;
     cursor: pointer;

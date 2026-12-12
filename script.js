@@ -143,7 +143,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=11");
+        const response = await fetch("words.json?v=12");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -192,14 +192,20 @@ function setupStartScreen() {
 }
 
 function initKeyboard() {
-    const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
-    alphabet.forEach(letter => {
-        const button = document.createElement("button");
-        button.id = `key-${letter}`;
-        button.textContent = letter;
-        button.className = "key-btn";
-        button.addEventListener("click", () => handleGuess(letter));
-        keyboard.appendChild(button);
+    // QWERTY配列（パソコンのキーボードと同じ並び）
+    const rows = ["QWERTYUIOP", "ASDFGHJKL", "ZXCVBNM"];
+    rows.forEach(rowLetters => {
+        const row = document.createElement("div");
+        row.className = "keyboard-row";
+        rowLetters.split("").forEach(letter => {
+            const button = document.createElement("button");
+            button.id = `key-${letter}`;
+            button.textContent = letter;
+            button.className = "key-btn";
+            button.addEventListener("click", () => handleGuess(letter));
+            row.appendChild(button);
+        });
+        keyboard.appendChild(row);
     });
 }
 
