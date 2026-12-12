@@ -58,11 +58,14 @@ let currentBattle = 1;
 let currentQuestion = 1;
 let isBattleActive = false;
 let clearedDungeons = [];
+let dungeonProgress = {}; // { dungeonId: { bestReached, bestCleared } }
 
 // ==========================================
 // DOM要素
 // ==========================================
 const startScreen = document.getElementById("start-screen");
+const floorScreen = document.getElementById("floor-screen");
+const settingsScreen = document.getElementById("settings-screen");
 const gameScreen = document.getElementById("game-screen");
 const dungeonListContainer = document.getElementById("dungeon-list");
 
@@ -96,7 +99,8 @@ function saveGame() {
         exp: playerEXP,
         maxHP: maxHP,
         maxMP: maxMP,
-        clearedDungeons: clearedDungeons
+        clearedDungeons: clearedDungeons,
+        dungeonProgress: dungeonProgress
     };
     localStorage.setItem("wordry_save", JSON.stringify(saveData));
 }
@@ -110,6 +114,7 @@ function loadGame() {
         maxHP = saveData.maxHP || 6;
         maxMP = saveData.maxMP || 3;
         clearedDungeons = saveData.clearedDungeons || [];
+        dungeonProgress = saveData.dungeonProgress || {};
     }
 }
 
@@ -121,6 +126,7 @@ btnResetSave.addEventListener("click", () => {
         maxHP = 6;
         maxMP = 3;
         clearedDungeons = [];
+        dungeonProgress = {};
         updateTownStatus();
         setupStartScreen();
         alert("データを初期化しました。");
@@ -132,7 +138,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=9");
+        const response = await fetch("words.json?v=10");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -165,17 +171,14 @@ function setupStartScreen() {
         btn.className = "btn-dungeon";
         const locked = dungeon.unlockAfter && !clearedDungeons.includes(dungeon.unlockAfter);
         const cleared = clearedDungeons.includes(dungeon.id);
+        const best = (dungeonProgress[dungeon.id] || {}).bestReached || 0;
         if (locked) {
             btn.disabled = true;
-            btn.innerHTML = `🔒 ${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">(${dungeons[dungeon.unlockAfter].name} 踏破で解放)</span>`;
+            btn.innerHTML = `🔒 ${dungeon.name}`;
         } else {
-            btn.innerHTML = `${cleared ? "✅ " : ""}${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">(${dungeon.desc}) / B${dungeon.maxFloors}F</span>`;
-            btn.addEventListener("click", () => {
-                currentDungeon = dungeon;
-                startScreen.classList.add("hidden");
-                gameScreen.classList.remove("hidden");
-                startNewDungeon();
-            });
+            const bestText = cleared ? "踏破済" : (best > 0 ? `最高到達 B${best}F` : "未踏破");
+            btn.innerHTML = `${cleared ? "✅ " : ""}${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">${bestText}</span>`;
+            btn.addEventListener("click", () => openFloorSelect(dungeon));
         }
 
         dungeonListContainer.appendChild(btn);
@@ -219,6 +222,55 @@ function checkLevelUp() {
     }
     saveGame();
 }
+
+// ==========================================
+// 階層選択・設定画面
+// ==========================================
+function getProgress(dungeonId) {
+    if (!dungeonProgress[dungeonId]) dungeonProgress[dungeonId] = { bestReached: 0, bestCleared: 0 };
+    return dungeonProgress[dungeonId];
+}
+
+function openFloorSelect(dungeon) {
+    currentDungeon = dungeon;
+    document.getElementById("floor-dungeon-name").textContent = dungeon.name;
+    const list = document.getElementById("floor-list");
+    list.innerHTML = "";
+    const unlockedUpTo = Math.min(dungeon.maxFloors, getProgress(dungeon.id).bestCleared + 1);
+    for (let floor = 1; floor <= dungeon.maxFloors; floor++) {
+        const btn = document.createElement("button");
+        btn.className = "btn-floor";
+        if (floor <= unlockedUpTo) {
+            btn.textContent = `B${floor}F`;
+            btn.addEventListener("click", () => {
+                floorScreen.classList.add("hidden");
+                gameScreen.classList.remove("hidden");
+                startNewDungeon(floor);
+            });
+        } else {
+            btn.textContent = `🔒 B${floor}F`;
+            btn.disabled = true;
+        }
+        list.appendChild(btn);
+    }
+    startScreen.classList.add("hidden");
+    floorScreen.classList.remove("hidden");
+}
+
+document.getElementById("btn-floor-back").addEventListener("click", () => {
+    floorScreen.classList.add("hidden");
+    startScreen.classList.remove("hidden");
+});
+
+document.getElementById("btn-settings").addEventListener("click", () => {
+    startScreen.classList.add("hidden");
+    settingsScreen.classList.remove("hidden");
+});
+
+document.getElementById("btn-settings-back").addEventListener("click", () => {
+    settingsScreen.classList.add("hidden");
+    startScreen.classList.remove("hidden");
+});
 
 function applyStatBonus(hpBonus, mpBonus) {
     maxHP += hpBonus;
@@ -291,10 +343,10 @@ function addLog(message, type = "") {
 // ==========================================
 // ゲーム進行処理
 // ==========================================
-function startNewDungeon() {
+function startNewDungeon(startFloor = 1) {
     playerHP = maxHP;
     playerMP = maxMP;
-    currentBattle = 1;
+    currentBattle = startFloor;
     currentQuestion = 1;
     currentDungeon.resetQueue();
     battleLog.innerHTML = "";
@@ -306,6 +358,11 @@ function startNewDungeon() {
 
 function startBattle() {
     isBattleActive = true;
+    const progress = getProgress(currentDungeon.id);
+    if (currentBattle > progress.bestReached) {
+        progress.bestReached = currentBattle;
+        saveGame();
+    }
     
     const wordData = currentDungeon.getRandomWord(currentBattle);
     currentWord = wordData.word.toUpperCase();
@@ -416,6 +473,7 @@ function checkWinLoss() {
             if (!clearedDungeons.includes(currentDungeon.id)) {
                 clearedDungeons.push(currentDungeon.id);
             }
+            getProgress(currentDungeon.id).bestCleared = currentDungeon.maxFloors;
 
             checkLevelUp();
             saveGame();
@@ -423,6 +481,9 @@ function checkWinLoss() {
             actionBtn.onclick = returnToTown;
         } else {
             // 階層クリア：キャンプで全回復してから次の階層へ
+            const progress = getProgress(currentDungeon.id);
+            if (currentBattle > progress.bestCleared) progress.bestCleared = currentBattle;
+            saveGame();
             playerHP = maxHP;
             playerMP = maxMP;
             addLog(`B${currentBattle}Fを制圧した！`, "system");

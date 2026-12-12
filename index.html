@@ -4,13 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wordry</title>
-    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
     <!-- スタート画面（街・ダンジョン選択） -->
     <div id="start-screen" class="container">
-        <h1 class="title">Wordry</h1>
-        
+        <div class="title-row">
+            <h1 class="title">Wordry</h1>
+            <button id="btn-settings" class="btn-gear" aria-label="設定">⚙</button>
+        </div>
+
         <!-- 街でのステータス表示 -->
         <div class="town-status">
             <span>Lv.<span id="start-lv">1</span></span>
@@ -18,12 +21,25 @@
         </div>
 
         <p class="start-desc">挑む迷宮を選択せよ</p>
-        
+
         <!-- ダンジョン一覧（script.jsでJSONから自動生成されます） -->
         <div id="dungeon-list" class="dungeon-list"></div>
+    </div>
 
-        <!-- データ初期化ボタン -->
+    <!-- 階層選択画面 -->
+    <div id="floor-screen" class="container hidden">
+        <h1 class="title" id="floor-dungeon-name">Wordry</h1>
+        <p class="start-desc">開始階層を選択せよ</p>
+        <div id="floor-list" class="floor-list"></div>
+        <button id="btn-floor-back" class="btn-back">戻る</button>
+    </div>
+
+    <!-- 設定画面 -->
+    <div id="settings-screen" class="container hidden">
+        <h1 class="title">設定</h1>
         <button id="btn-reset-save" class="btn-reset">セーブデータを初期化</button>
+        <br>
+        <button id="btn-settings-back" class="btn-back">戻る</button>
     </div>
 
     <!-- ゲーム画面（戦闘） -->
@@ -40,7 +56,7 @@
 
         <!-- 戦闘ログ -->
         <div id="battle-log" class="battle-log"></div>
-        
+
         <!-- 単語表示 -->
         <div id="word-display" class="word-display"></div>
 
@@ -57,7 +73,7 @@
         <!-- 次へ / 帰還ボタン -->
         <button id="action-btn" class="btn-action hidden"></button>
     </div>
-    
-    <script src="script.js?v=9"></script>
+
+    <script src="script.js?v=10"></script>
 </body>
 </html>
