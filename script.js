@@ -143,7 +143,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=12");
+        const response = await fetch("words.json?v=13");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
