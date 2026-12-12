@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wordry</title>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <!-- スタート画面（街・ダンジョン選択） -->
@@ -33,7 +33,7 @@
         <!-- 戦闘中のステータス表示 -->
         <div class="status-panel">
             <div class="lv-display">Lv.<span id="player-lv">1</span></div>
-            <div class="floor-display">B<span id="current-floor">1</span>F</div>
+            <div class="floor-display">B<span id="current-floor">1</span>F <span id="current-question"></span></div>
             <div class="hp-display">HP: <span id="player-hp">6</span>/<span id="max-hp">6</span></div>
             <div class="mp-display">MP: <span id="player-mp">3</span>/<span id="max-mp">3</span></div>
         </div>
@@ -58,6 +58,6 @@
         <button id="action-btn" class="btn-action hidden"></button>
     </div>
     
-    <script src="script.js?v=3"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>

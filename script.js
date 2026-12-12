@@ -7,6 +7,8 @@ class Dungeon {
         this.name = data.name;
         this.desc = data.desc;
         this.maxFloors = data.maxFloors;
+        this.questionsPerFloor = data.questionsPerFloor || 10;
+        this.finalFloorQuestions = data.finalFloorQuestions || this.questionsPerFloor;
         this.words = pool; // 出題プール（words.jsonの単語マスターから絞り込み済み）
         this.usedWords = new Set();
     }
@@ -47,6 +49,7 @@ let maxHP = 6;
 let maxMP = 3;
 
 let currentBattle = 1;
+let currentQuestion = 1;
 let isBattleActive = false;
 
 // ==========================================
@@ -60,6 +63,7 @@ const startLvDisplay = document.getElementById("start-lv");
 const startExpDisplay = document.getElementById("start-exp");
 const playerLvDisplay = document.getElementById("player-lv");
 const floorDisplay = document.getElementById("current-floor");
+const questionDisplay = document.getElementById("current-question");
 
 const hpDisplay = document.getElementById("player-hp");
 const maxHpDisplay = document.getElementById("max-hp");
@@ -117,7 +121,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=3");
+        const response = await fetch("words.json?v=4");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -178,10 +182,10 @@ function initKeyboard() {
 function checkLevelUp() {
     let oldLevel = playerLevel;
 
-    if (playerEXP >= 240) playerLevel = 5;
-    else if (playerEXP >= 140) playerLevel = 4;
-    else if (playerEXP >= 70) playerLevel = 3;
-    else if (playerEXP >= 25) playerLevel = 2;
+    if (playerEXP >= 600) playerLevel = 5;
+    else if (playerEXP >= 360) playerLevel = 4;
+    else if (playerEXP >= 180) playerLevel = 3;
+    else if (playerEXP >= 60) playerLevel = 2;
     else playerLevel = 1;
 
     if (playerLevel > oldLevel) {
@@ -270,6 +274,7 @@ function startNewDungeon() {
     playerHP = maxHP;
     playerMP = maxMP;
     currentBattle = 1;
+    currentQuestion = 1;
     currentDungeon.resetQueue();
     battleLog.innerHTML = "";
     addLog(`【${currentDungeon.name} に入った】`, "system");
@@ -287,9 +292,10 @@ function startBattle() {
     guessedLetters = [];
 
     floorDisplay.textContent = currentBattle;
+    questionDisplay.textContent = `(${currentQuestion}/${currentDungeon.getQuestionCount(currentBattle)})`;
     actionBtn.classList.add("hidden");
-    
-    addLog(`--- B${currentBattle}F ---`, "system");
+
+    addLog(`--- B${currentBattle}F ${currentQuestion}/${currentDungeon.getQuestionCount(currentBattle)} ---`, "system");
     addLog("未知のモンスターが現れた！", "hit");
 
     updateStatus();
@@ -376,24 +382,29 @@ function checkWinLoss() {
         checkLevelUp();
         disableAllButtons();
         
-        if (currentBattle >= currentDungeon.maxFloors) {
+        if (currentQuestion < currentDungeon.getQuestionCount(currentBattle)) {
+            // 同じ階層の次の問題へ（回復なし）
+            actionBtn.textContent = "次の敵へ (NEXT)";
+            actionBtn.onclick = () => { currentQuestion++; startBattle(); };
+        } else if (currentBattle >= currentDungeon.maxFloors) {
             const clearBonus = currentDungeon.getClearBonus();
             playerEXP += clearBonus;
-            
+
             addLog(`【${currentDungeon.name} を踏破した！】`, "system");
             addLog(`踏破ボーナス！ 経験値を ${clearBonus} 獲得した！`, "system");
-            
+
             checkLevelUp();
             actionBtn.textContent = "街へ帰還する";
             actionBtn.onclick = returnToTown;
         } else {
-            // キャンプで全回復してから次の階層へ
+            // 階層クリア：キャンプで全回復してから次の階層へ
             playerHP = maxHP;
             playerMP = maxMP;
+            addLog(`B${currentBattle}Fを制圧した！`, "system");
             addLog(`キャンプで休息し、HPとMPが全回復した。`, "system");
             updateStatus();
             actionBtn.textContent = "次の階層へ進む (NEXT)";
-            actionBtn.onclick = () => { currentBattle++; startBattle(); };
+            actionBtn.onclick = () => { currentBattle++; currentQuestion = 1; startBattle(); };
         }
         actionBtn.classList.remove("hidden");
 

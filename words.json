@@ -5257,7 +5257,9 @@
       "name": "Basic English",
       "desc": "基礎英単語750",
       "maxFloors": 10,
-      "tiered": true
+      "tiered": true,
+      "questionsPerFloor": 10,
+      "finalFloorQuestions": 20
     }
   ]
 }
