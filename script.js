@@ -8,21 +8,20 @@ class Dungeon {
         this.desc = data.desc;
         this.maxFloors = data.maxFloors;
         this.words = pool; // 出題プール（words.jsonの単語マスターから絞り込み済み）
-        this.queue = [];
+        this.usedWords = new Set();
     }
 
-    // 探索開始時にプールをシャッフルし、重複なしで引く
     resetQueue() {
-        this.queue = [...this.words];
-        for (let i = this.queue.length - 1; i > 0; i--) {
-            const j = Math.floor(Math.random() * (i + 1));
-            [this.queue[i], this.queue[j]] = [this.queue[j], this.queue[i]];
-        }
+        this.usedWords = new Set();
     }
 
-    getRandomWord() {
-        if (this.queue.length === 0) this.resetQueue();
-        return this.queue.pop();
+    // 第N階層では tier 1〜N の単語が出題される（階層が進むほど範囲が広がる）
+    getRandomWord(floor) {
+        let pool = this.words.filter(w => (w.tier || 1) <= floor && !this.usedWords.has(w.word));
+        if (pool.length === 0) pool = this.words.filter(w => (w.tier || 1) <= floor);
+        const word = pool[Math.floor(Math.random() * pool.length)];
+        this.usedWords.add(word.word);
+        return word;
     }
 
     getClearBonus() {
@@ -118,7 +117,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=1");
+        const response = await fetch("words.json?v=2");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -282,7 +281,7 @@ function startNewDungeon() {
 function startBattle() {
     isBattleActive = true;
     
-    const wordData = currentDungeon.getRandomWord();
+    const wordData = currentDungeon.getRandomWord(currentBattle);
     currentWord = wordData.word.toUpperCase();
     currentJpn = wordData.jpn || "";
     guessedLetters = [];
@@ -387,6 +386,11 @@ function checkWinLoss() {
             actionBtn.textContent = "街へ帰還する";
             actionBtn.onclick = returnToTown;
         } else {
+            // キャンプで全回復してから次の階層へ
+            playerHP = maxHP;
+            playerMP = maxMP;
+            addLog(`キャンプで休息し、HPとMPが全回復した。`, "system");
+            updateStatus();
             actionBtn.textContent = "次の階層へ進む (NEXT)";
             actionBtn.onclick = () => { currentBattle++; startBattle(); };
         }
