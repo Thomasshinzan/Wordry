@@ -30,6 +30,11 @@ class Dungeon {
     getClearBonus() {
         return this.maxFloors * 2; // 踏破ボーナスは階層×2
     }
+
+    // 各階層の出題数（最下層だけ多い）
+    getQuestionCount(floor) {
+        return floor >= this.maxFloors ? this.finalFloorQuestions : this.questionsPerFloor;
+    }
 }
 
 // ==========================================
@@ -127,7 +132,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=7");
+        const response = await fetch("words.json?v=8");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
