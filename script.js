@@ -143,7 +143,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=13");
+        const response = await fetch("words.json?v=14");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -445,8 +445,9 @@ function startBattle() {
 btnHeal.addEventListener("click", () => {
     if (!isBattleActive || playerMP < 1 || playerHP >= maxHP) return;
     playerMP -= 1;
-    playerHP = Math.min(maxHP, playerHP + 2);
-    addLog("『ヒール』を唱えた！ 光が傷を癒やす！ HP+2", "magic");
+    const healAmount = Math.max(1, Math.ceil(maxHP * 0.2)); // 最大HPの20%回復（切り上げ）
+    playerHP = Math.min(maxHP, playerHP + healAmount);
+    addLog(`『ヒール』を唱えた！ 光が傷を癒やす！ HP+${healAmount}`, "magic");
     updateStatus();
 });
 
