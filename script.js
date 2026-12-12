@@ -7,6 +7,7 @@ class Dungeon {
         this.name = data.name;
         this.desc = data.desc;
         this.maxFloors = data.maxFloors;
+        this.unlockAfter = data.unlockAfter || null;
         this.questionsPerFloor = data.questionsPerFloor || 10;
         this.finalFloorQuestions = data.finalFloorQuestions || this.questionsPerFloor;
         this.words = pool; // 出題プール（words.jsonの単語マスターから絞り込み済み）
@@ -51,6 +52,7 @@ let maxMP = 3;
 let currentBattle = 1;
 let currentQuestion = 1;
 let isBattleActive = false;
+let clearedDungeons = [];
 
 // ==========================================
 // DOM要素
@@ -88,7 +90,8 @@ function saveGame() {
         level: playerLevel,
         exp: playerEXP,
         maxHP: maxHP,
-        maxMP: maxMP
+        maxMP: maxMP,
+        clearedDungeons: clearedDungeons
     };
     localStorage.setItem("wordry_save", JSON.stringify(saveData));
 }
@@ -101,6 +104,7 @@ function loadGame() {
         playerEXP = saveData.exp || 0;
         maxHP = saveData.maxHP || 6;
         maxMP = saveData.maxMP || 3;
+        clearedDungeons = saveData.clearedDungeons || [];
     }
 }
 
@@ -111,7 +115,9 @@ btnResetSave.addEventListener("click", () => {
         playerEXP = 0;
         maxHP = 6;
         maxMP = 3;
+        clearedDungeons = [];
         updateTownStatus();
+        setupStartScreen();
         alert("データを初期化しました。");
     }
 });
@@ -121,13 +127,14 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=4");
+        const response = await fetch("words.json?v=5");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
         // 単語マスター（Basic English 750語）から、ダンジョン定義の条件でプールを作る
         for (const def of rawData.dungeons) {
             const pool = rawData.words.filter(w =>
+                (!w.dungeon || w.dungeon === def.id) &&
                 (!def.groups || def.groups.includes(w.group)) &&
                 (!def.pos || def.pos.includes(w.pos))
             );
@@ -151,15 +158,21 @@ function setupStartScreen() {
         const dungeon = dungeons[key];
         const btn = document.createElement("button");
         btn.className = "btn-dungeon";
-        btn.innerHTML = `${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">(${dungeon.desc}) / B${dungeon.maxFloors}F</span>`;
-        
-        btn.addEventListener("click", () => {
-            currentDungeon = dungeon; 
-            startScreen.classList.add("hidden");
-            gameScreen.classList.remove("hidden");
-            startNewDungeon();
-        });
-        
+        const locked = dungeon.unlockAfter && !clearedDungeons.includes(dungeon.unlockAfter);
+        const cleared = clearedDungeons.includes(dungeon.id);
+        if (locked) {
+            btn.disabled = true;
+            btn.innerHTML = `🔒 ${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">(${dungeons[dungeon.unlockAfter].name} 踏破で解放)</span>`;
+        } else {
+            btn.innerHTML = `${cleared ? "✅ " : ""}${dungeon.name} <span style="font-size:0.9rem; color:#9ca3af;">(${dungeon.desc}) / B${dungeon.maxFloors}F</span>`;
+            btn.addEventListener("click", () => {
+                currentDungeon = dungeon;
+                startScreen.classList.add("hidden");
+                gameScreen.classList.remove("hidden");
+                startNewDungeon();
+            });
+        }
+
         dungeonListContainer.appendChild(btn);
     }
 }
@@ -392,8 +405,12 @@ function checkWinLoss() {
 
             addLog(`【${currentDungeon.name} を踏破した！】`, "system");
             addLog(`踏破ボーナス！ 経験値を ${clearBonus} 獲得した！`, "system");
+            if (!clearedDungeons.includes(currentDungeon.id)) {
+                clearedDungeons.push(currentDungeon.id);
+            }
 
             checkLevelUp();
+            saveGame();
             actionBtn.textContent = "街へ帰還する";
             actionBtn.onclick = returnToTown;
         } else {
@@ -422,6 +439,7 @@ function checkWinLoss() {
 
 function returnToTown() {
     updateTownStatus();
+    setupStartScreen();
     saveGame();
     gameScreen.classList.add("hidden");
     startScreen.classList.remove("hidden");

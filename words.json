@@ -5,5261 +5,6046 @@
       "jpn": "口座・説明",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "ACT",
       "jpn": "行為",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "ADDITION",
       "jpn": "追加・足し算",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "ADJUSTMENT",
       "jpn": "調整",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "ADVERTISEMENT",
       "jpn": "広告",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "AGREEMENT",
       "jpn": "合意",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "AIR",
       "jpn": "空気",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "AMOUNT",
       "jpn": "量",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "AMUSEMENT",
       "jpn": "楽しみ",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "ANIMAL",
       "jpn": "動物",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "ANSWER",
       "jpn": "答え",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "APPARATUS",
       "jpn": "装置",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "APPROVAL",
       "jpn": "承認",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "ARGUMENT",
       "jpn": "議論",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "ART",
       "jpn": "芸術",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "ATTACK",
       "jpn": "攻撃",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "ATTEMPT",
       "jpn": "試み",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "ATTENTION",
       "jpn": "注意",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "ATTRACTION",
       "jpn": "魅力・引力",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "AUTHORITY",
       "jpn": "権威",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "BACK",
       "jpn": "背中・後ろ",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "BALANCE",
       "jpn": "バランス",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "BASE",
       "jpn": "基礎",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "BEHAVIOR",
       "jpn": "行動",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "BELIEF",
       "jpn": "信念",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "BIRTH",
       "jpn": "誕生",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "BIT",
       "jpn": "少し",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "BITE",
       "jpn": "噛むこと",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "BLOOD",
       "jpn": "血",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "BLOW",
       "jpn": "打撃",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "BODY",
       "jpn": "体",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "BRASS",
       "jpn": "真鍮",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "BREAD",
       "jpn": "パン",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "BREATH",
       "jpn": "息",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "BROTHER",
       "jpn": "兄弟",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "BUILDING",
       "jpn": "建物",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "BURN",
       "jpn": "やけど",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "BURST",
       "jpn": "破裂",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "BUSINESS",
       "jpn": "仕事・商売",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "BUTTER",
       "jpn": "バター",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "CANVAS",
       "jpn": "帆布・画布",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "CARE",
       "jpn": "世話・注意",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "CAUSE",
       "jpn": "原因",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "CHALK",
       "jpn": "チョーク",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "CHANCE",
       "jpn": "機会",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "CHANGE",
       "jpn": "変化",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "CLOTH",
       "jpn": "布",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "COAL",
       "jpn": "石炭",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "COLOR",
       "jpn": "色",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "COMFORT",
       "jpn": "快適さ",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "COMMITTEE",
       "jpn": "委員会",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "COMPANY",
       "jpn": "会社・仲間",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "COMPARISON",
       "jpn": "比較",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "COMPETITION",
       "jpn": "競争",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "CONDITION",
       "jpn": "状態・条件",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "CONNECTION",
       "jpn": "つながり",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "CONTROL",
       "jpn": "支配・制御",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "COOK",
       "jpn": "料理人",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "COPPER",
       "jpn": "銅",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "COPY",
       "jpn": "写し",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "CORK",
       "jpn": "コルク",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "COTTON",
       "jpn": "綿",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "COUGH",
       "jpn": "咳",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "COUNTRY",
       "jpn": "国・田舎",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "COVER",
       "jpn": "覆い",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "CRACK",
       "jpn": "ひび",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "CREDIT",
       "jpn": "信用",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "CRIME",
       "jpn": "犯罪",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "CRUSH",
       "jpn": "押しつぶすこと",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "CRY",
       "jpn": "叫び・泣くこと",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "CURRENT",
       "jpn": "流れ・電流",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "CURVE",
       "jpn": "曲線",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "DAMAGE",
       "jpn": "損害",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "DANGER",
       "jpn": "危険",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "DAUGHTER",
       "jpn": "娘",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "DAY",
       "jpn": "日",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "DEATH",
       "jpn": "死",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "DEBT",
       "jpn": "借金",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "DECISION",
       "jpn": "決定",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "DEGREE",
       "jpn": "程度・度",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "DESIGN",
       "jpn": "設計・デザイン",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "DESIRE",
       "jpn": "欲望",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "DESTRUCTION",
       "jpn": "破壊",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "DETAIL",
       "jpn": "詳細",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "DEVELOPMENT",
       "jpn": "発達・開発",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "DIGESTION",
       "jpn": "消化",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "DIRECTION",
       "jpn": "方向",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "DISCOVERY",
       "jpn": "発見",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "DISCUSSION",
       "jpn": "議論",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "DISEASE",
       "jpn": "病気",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "DISGUST",
       "jpn": "嫌悪",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "DISTANCE",
       "jpn": "距離",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "DISTRIBUTION",
       "jpn": "分配",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "DIVISION",
       "jpn": "分割・割り算",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "DOUBT",
       "jpn": "疑い",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "DRINK",
       "jpn": "飲み物",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "DRIVING",
       "jpn": "運転",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "DUST",
       "jpn": "ほこり",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "EARTH",
       "jpn": "地球・土",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "EDGE",
       "jpn": "端",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "EDUCATION",
       "jpn": "教育",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "EFFECT",
       "jpn": "効果",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "END",
       "jpn": "終わり",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "ERROR",
       "jpn": "誤り",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "EVENT",
       "jpn": "出来事",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "EXAMPLE",
       "jpn": "例",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "EXCHANGE",
       "jpn": "交換",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "EXISTENCE",
       "jpn": "存在",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "EXPANSION",
       "jpn": "拡大",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "EXPERIENCE",
       "jpn": "経験",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "EXPERT",
       "jpn": "専門家",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "FACT",
       "jpn": "事実",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "FALL",
       "jpn": "落下・秋",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "FAMILY",
       "jpn": "家族",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "FATHER",
       "jpn": "父",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "FEAR",
       "jpn": "恐れ",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "FEELING",
       "jpn": "感情",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "FICTION",
       "jpn": "小説・作り話",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "FIELD",
       "jpn": "野原・分野",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "FIGHT",
       "jpn": "戦い",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "FIRE",
       "jpn": "火",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "FLAME",
       "jpn": "炎",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "FLIGHT",
       "jpn": "飛行・逃亡",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "FLOWER",
       "jpn": "花",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "FOLD",
       "jpn": "折り目",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "FOOD",
       "jpn": "食べ物",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "FORCE",
       "jpn": "力",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "FORM",
       "jpn": "形・形式",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "FRIEND",
       "jpn": "友達",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "FRONT",
       "jpn": "前",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "FRUIT",
       "jpn": "果物",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "GLASS",
       "jpn": "ガラス・コップ",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "GOLD",
       "jpn": "金",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "GOVERNMENT",
       "jpn": "政府",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "GRAIN",
       "jpn": "穀物・粒",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "GRASS",
       "jpn": "草",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "GRIP",
       "jpn": "握ること",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "GROUP",
       "jpn": "集団",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "GROWTH",
       "jpn": "成長",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "GUIDE",
       "jpn": "案内人",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "HARBOR",
       "jpn": "港",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "HARMONY",
       "jpn": "調和",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "HATE",
       "jpn": "憎しみ",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "HEARING",
       "jpn": "聴覚",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "HEAT",
       "jpn": "熱",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "HELP",
       "jpn": "助け",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "HISTORY",
       "jpn": "歴史",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "HOLE",
       "jpn": "穴",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "HOPE",
       "jpn": "希望",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "HOUR",
       "jpn": "時間",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "HUMOR",
       "jpn": "ユーモア",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "ICE",
       "jpn": "氷",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "IDEA",
       "jpn": "考え",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "IMPULSE",
       "jpn": "衝動",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "INCREASE",
       "jpn": "増加",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "INDUSTRY",
       "jpn": "産業",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "INK",
       "jpn": "インク",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "INSECT",
       "jpn": "昆虫",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "INSTRUMENT",
       "jpn": "道具・楽器",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "INSURANCE",
       "jpn": "保険",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "INTEREST",
       "jpn": "興味・利息",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "INVENTION",
       "jpn": "発明",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "IRON",
       "jpn": "鉄",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "JELLY",
       "jpn": "ゼリー",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "JOIN",
       "jpn": "結合",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "JOURNEY",
       "jpn": "旅",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "JUDGE",
       "jpn": "裁判官",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "JUMP",
       "jpn": "跳躍",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "KICK",
       "jpn": "蹴ること",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "KISS",
       "jpn": "キス",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "KNOWLEDGE",
       "jpn": "知識",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "LAND",
       "jpn": "土地",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "LANGUAGE",
       "jpn": "言語",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "LAUGH",
       "jpn": "笑い",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "LAW",
       "jpn": "法律",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "LEAD",
       "jpn": "鉛・先導",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "LEARNING",
       "jpn": "学習",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "LEATHER",
       "jpn": "革",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "LETTER",
       "jpn": "手紙・文字",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "LEVEL",
       "jpn": "水準",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "LIFT",
       "jpn": "持ち上げること",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "LIGHT",
       "jpn": "光",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "LIMIT",
       "jpn": "限界",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "LINEN",
       "jpn": "亜麻布",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "LIQUID",
       "jpn": "液体",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "LIST",
       "jpn": "一覧",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "LOOK",
       "jpn": "見ること・外見",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "LOSS",
       "jpn": "損失",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "LOVE",
       "jpn": "愛",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "MACHINE",
       "jpn": "機械",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "MAN",
       "jpn": "男・人",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "MANAGER",
       "jpn": "管理者",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "MARK",
       "jpn": "印",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "MARKET",
       "jpn": "市場",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "MASS",
       "jpn": "塊・質量",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "MEAL",
       "jpn": "食事",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "MEASURE",
       "jpn": "測定",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "MEAT",
       "jpn": "肉",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "MEETING",
       "jpn": "会議・出会い",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "MEMORY",
       "jpn": "記憶",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "METAL",
       "jpn": "金属",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "MIDDLE",
       "jpn": "真ん中",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "MILK",
       "jpn": "牛乳",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "MIND",
       "jpn": "心",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "MINE",
       "jpn": "鉱山",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "MINUTE",
       "jpn": "分",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "MIST",
       "jpn": "霧",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "MONEY",
       "jpn": "お金",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "MONTH",
       "jpn": "月",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "MORNING",
       "jpn": "朝",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "MOTHER",
       "jpn": "母",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "MOTION",
       "jpn": "運動",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "MOUNTAIN",
       "jpn": "山",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "MOVE",
       "jpn": "移動",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "MUSIC",
       "jpn": "音楽",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "NAME",
       "jpn": "名前",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "NATION",
       "jpn": "国家",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "NEED",
       "jpn": "必要",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "NEWS",
       "jpn": "知らせ",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "NIGHT",
       "jpn": "夜",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "NOISE",
       "jpn": "騒音",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "NOTE",
       "jpn": "メモ・音符",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "NUMBER",
       "jpn": "数",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "OBSERVATION",
       "jpn": "観察",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "OFFER",
       "jpn": "申し出",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "OIL",
       "jpn": "油",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "OPERATION",
       "jpn": "手術・操作",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "OPINION",
       "jpn": "意見",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "ORDER",
       "jpn": "順序・命令",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "ORGANIZATION",
       "jpn": "組織",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "ORNAMENT",
       "jpn": "装飾",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "OWNER",
       "jpn": "所有者",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "PAGE",
       "jpn": "ページ",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "PAIN",
       "jpn": "痛み",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "PAINT",
       "jpn": "塗料",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "PAPER",
       "jpn": "紙",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "PART",
       "jpn": "部分",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "PASTE",
       "jpn": "のり・ペースト",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "PAYMENT",
       "jpn": "支払い",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "PEACE",
       "jpn": "平和",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "PERSON",
       "jpn": "人",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "PLACE",
       "jpn": "場所",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "PLANT",
       "jpn": "植物・工場",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "PLAY",
       "jpn": "遊び・劇",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "PLEASURE",
       "jpn": "喜び",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "POINT",
       "jpn": "点",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "POISON",
       "jpn": "毒",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "POLISH",
       "jpn": "磨くこと",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "PORTER",
       "jpn": "運搬人",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "POSITION",
       "jpn": "位置・立場",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "POWDER",
       "jpn": "粉",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "POWER",
       "jpn": "力",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "PRICE",
       "jpn": "価格",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "PRINT",
       "jpn": "印刷",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "PROCESS",
       "jpn": "過程",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "PRODUCE",
       "jpn": "農産物",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "PROFIT",
       "jpn": "利益",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "PROPERTY",
       "jpn": "財産・性質",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "PROSE",
       "jpn": "散文",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "PROTEST",
       "jpn": "抗議",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "PULL",
       "jpn": "引くこと",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "PUNISHMENT",
       "jpn": "罰",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "PURPOSE",
       "jpn": "目的",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "PUSH",
       "jpn": "押すこと",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "QUALITY",
       "jpn": "質",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "QUESTION",
       "jpn": "質問",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "RAIN",
       "jpn": "雨",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "RANGE",
       "jpn": "範囲",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "RATE",
       "jpn": "割合・速度",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "RAY",
       "jpn": "光線",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "REACTION",
       "jpn": "反応",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "READING",
       "jpn": "読書",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "REASON",
       "jpn": "理由",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "RECORD",
       "jpn": "記録",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "REGRET",
       "jpn": "後悔",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "RELATION",
       "jpn": "関係",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "RELIGION",
       "jpn": "宗教",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "REPRESENTATIVE",
       "jpn": "代表",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "REQUEST",
       "jpn": "要求",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "RESPECT",
       "jpn": "尊敬",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "REST",
       "jpn": "休息・残り",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "REWARD",
       "jpn": "報酬",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "RHYTHM",
       "jpn": "リズム",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "RICE",
       "jpn": "米",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "RIVER",
       "jpn": "川",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "ROAD",
       "jpn": "道",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "ROLL",
       "jpn": "巻くこと・名簿",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "ROOM",
       "jpn": "部屋",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "RUB",
       "jpn": "こすること",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "RULE",
       "jpn": "規則",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "RUN",
       "jpn": "走ること",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "SALT",
       "jpn": "塩",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "SAND",
       "jpn": "砂",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "SCALE",
       "jpn": "尺度・はかり",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "SCIENCE",
       "jpn": "科学",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "SEA",
       "jpn": "海",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "SEAT",
       "jpn": "席",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "SECRETARY",
       "jpn": "秘書",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "SELECTION",
       "jpn": "選択",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "SELF",
       "jpn": "自己",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "SENSE",
       "jpn": "感覚・意味",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "SERVANT",
       "jpn": "召使い",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "SEX",
       "jpn": "性別",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "SHADE",
       "jpn": "陰",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "SHAKE",
       "jpn": "揺れ",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "SHAME",
       "jpn": "恥",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "SHOCK",
       "jpn": "衝撃",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "SIDE",
       "jpn": "側",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "SIGN",
       "jpn": "標識・兆候",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "SILK",
       "jpn": "絹",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "SILVER",
       "jpn": "銀",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "SISTER",
       "jpn": "姉妹",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "SIZE",
       "jpn": "大きさ",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "SKY",
       "jpn": "空",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "SLEEP",
       "jpn": "眠り",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "SLIP",
       "jpn": "滑ること",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "SLOPE",
       "jpn": "坂",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "SMASH",
       "jpn": "粉砕",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "SMELL",
       "jpn": "におい",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "SMILE",
       "jpn": "微笑み",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "SMOKE",
       "jpn": "煙",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "SNEEZE",
       "jpn": "くしゃみ",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "SNOW",
       "jpn": "雪",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "SOAP",
       "jpn": "石けん",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "SOCIETY",
       "jpn": "社会",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "SON",
       "jpn": "息子",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "SONG",
       "jpn": "歌",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "SORT",
       "jpn": "種類",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "SOUND",
       "jpn": "音",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "SOUP",
       "jpn": "スープ",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "SPACE",
       "jpn": "空間",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "STAGE",
       "jpn": "舞台・段階",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "START",
       "jpn": "開始",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "STATEMENT",
       "jpn": "声明",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "STEAM",
       "jpn": "蒸気",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "STEEL",
       "jpn": "鋼",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "STEP",
       "jpn": "一歩・段",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "STITCH",
       "jpn": "縫い目",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "STONE",
       "jpn": "石",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "STOP",
       "jpn": "停止",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "STORY",
       "jpn": "物語",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "STRETCH",
       "jpn": "伸ばすこと",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "STRUCTURE",
       "jpn": "構造",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "SUBSTANCE",
       "jpn": "物質",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "SUGAR",
       "jpn": "砂糖",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "SUGGESTION",
       "jpn": "提案",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "SUMMER",
       "jpn": "夏",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "SUPPORT",
       "jpn": "支援",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "SURPRISE",
       "jpn": "驚き",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "SWIM",
       "jpn": "泳ぐこと",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "SYSTEM",
       "jpn": "仕組み",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "TALK",
       "jpn": "話",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "TASTE",
       "jpn": "味",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "TAX",
       "jpn": "税金",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "TEACHING",
       "jpn": "教えること",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "TENDENCY",
       "jpn": "傾向",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "TEST",
       "jpn": "試験",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "THEORY",
       "jpn": "理論",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "THING",
       "jpn": "物・事",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "THOUGHT",
       "jpn": "考え",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "THUNDER",
       "jpn": "雷",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "TIME",
       "jpn": "時間",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "TIN",
       "jpn": "すず",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "TOP",
       "jpn": "頂上",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "TOUCH",
       "jpn": "触れること",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "TRADE",
       "jpn": "貿易・商売",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "TRANSPORT",
       "jpn": "輸送",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "TRICK",
       "jpn": "いたずら・芸当",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "TROUBLE",
       "jpn": "面倒・問題",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "TURN",
       "jpn": "回転・順番",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "TWIST",
       "jpn": "ねじれ",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "UNIT",
       "jpn": "単位",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "USE",
       "jpn": "使用",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "VALUE",
       "jpn": "価値",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "VERSE",
       "jpn": "詩",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "VESSEL",
       "jpn": "容器・船",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "VIEW",
       "jpn": "眺め・見解",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "VOICE",
       "jpn": "声",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "WALK",
       "jpn": "歩くこと",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "WAR",
       "jpn": "戦争",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "WASH",
       "jpn": "洗うこと",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "WASTE",
       "jpn": "無駄・廃棄物",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "WATER",
       "jpn": "水",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "WAVE",
       "jpn": "波",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "WAX",
       "jpn": "ろう",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "WAY",
       "jpn": "道・方法",
       "pos": "noun",
       "group": "general",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "WEATHER",
       "jpn": "天気",
       "pos": "noun",
       "group": "general",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "WEEK",
       "jpn": "週",
       "pos": "noun",
       "group": "general",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "WEIGHT",
       "jpn": "重さ",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "WIND",
       "jpn": "風",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "WINE",
       "jpn": "ワイン",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "WINTER",
       "jpn": "冬",
       "pos": "noun",
       "group": "general",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "WOMAN",
       "jpn": "女",
       "pos": "noun",
       "group": "general",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "WOOD",
       "jpn": "木材",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "WOOL",
       "jpn": "羊毛",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "WORD",
       "jpn": "単語",
       "pos": "noun",
       "group": "general",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "WORK",
       "jpn": "仕事",
       "pos": "noun",
       "group": "general",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "WOUND",
       "jpn": "傷",
       "pos": "noun",
       "group": "general",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "WRITING",
       "jpn": "書くこと",
       "pos": "noun",
       "group": "general",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "YEAR",
       "jpn": "年",
       "pos": "noun",
       "group": "general",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "ANGLE",
       "jpn": "角度",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "ANT",
       "jpn": "アリ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "APPLE",
       "jpn": "りんご",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "ARCH",
       "jpn": "アーチ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "ARM",
       "jpn": "腕",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "ARMY",
       "jpn": "軍隊",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "BABY",
       "jpn": "赤ちゃん",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "BAG",
       "jpn": "かばん",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "BALL",
       "jpn": "ボール",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "BAND",
       "jpn": "帯・楽団",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "BASIN",
       "jpn": "たらい・盆地",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "BASKET",
       "jpn": "かご",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "BATH",
       "jpn": "風呂",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "BED",
       "jpn": "ベッド",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "BEE",
       "jpn": "ハチ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "BELL",
       "jpn": "鐘",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "BERRY",
       "jpn": "ベリー",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "BIRD",
       "jpn": "鳥",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "BLADE",
       "jpn": "刃",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "BOARD",
       "jpn": "板",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "BOAT",
       "jpn": "船",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "BONE",
       "jpn": "骨",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "BOOK",
       "jpn": "本",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "BOOT",
       "jpn": "ブーツ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "BOTTLE",
       "jpn": "瓶",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "BOX",
       "jpn": "箱",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "BOY",
       "jpn": "少年",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "BRAIN",
       "jpn": "脳",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "BRAKE",
       "jpn": "ブレーキ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "BRANCH",
       "jpn": "枝",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "BRICK",
       "jpn": "れんが",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "BRIDGE",
       "jpn": "橋",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "BRUSH",
       "jpn": "ブラシ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "BUCKET",
       "jpn": "バケツ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "BULB",
       "jpn": "電球・球根",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "BUTTON",
       "jpn": "ボタン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "CAKE",
       "jpn": "ケーキ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "CAMERA",
       "jpn": "カメラ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "CARD",
       "jpn": "カード",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "CART",
       "jpn": "荷車",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "CARRIAGE",
       "jpn": "馬車",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "CAT",
       "jpn": "猫",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "CHAIN",
       "jpn": "鎖",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "CHEESE",
       "jpn": "チーズ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "CHEST",
       "jpn": "胸・箱",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "CHIN",
       "jpn": "あご",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "CHURCH",
       "jpn": "教会",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "CIRCLE",
       "jpn": "円",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "CLOCK",
       "jpn": "時計",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "CLOUD",
       "jpn": "雲",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "COAT",
       "jpn": "コート",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "COLLAR",
       "jpn": "襟",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "COMB",
       "jpn": "くし",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "CORD",
       "jpn": "ひも",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "COW",
       "jpn": "牛",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "CUP",
       "jpn": "カップ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "CURTAIN",
       "jpn": "カーテン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "CUSHION",
       "jpn": "クッション",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "DOG",
       "jpn": "犬",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "DOOR",
       "jpn": "ドア",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "DRAIN",
       "jpn": "排水溝",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "DRAWER",
       "jpn": "引き出し",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "DRESS",
       "jpn": "ドレス・服",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "DROP",
       "jpn": "しずく",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "EAR",
       "jpn": "耳",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "EGG",
       "jpn": "卵",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "ENGINE",
       "jpn": "エンジン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "EYE",
       "jpn": "目",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "FACE",
       "jpn": "顔",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "FARM",
       "jpn": "農場",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "FEATHER",
       "jpn": "羽",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "FINGER",
       "jpn": "指",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "FISH",
       "jpn": "魚",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "FLAG",
       "jpn": "旗",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "FLOOR",
       "jpn": "床・階",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "FLY",
       "jpn": "ハエ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "FOOT",
       "jpn": "足",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "FORK",
       "jpn": "フォーク",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "FOWL",
       "jpn": "家禽",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "FRAME",
       "jpn": "枠",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "GARDEN",
       "jpn": "庭",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "GIRL",
       "jpn": "少女",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "GLOVE",
       "jpn": "手袋",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "GOAT",
       "jpn": "ヤギ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "GUN",
       "jpn": "銃",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "HAIR",
       "jpn": "髪",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "HAMMER",
       "jpn": "ハンマー",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "HAND",
       "jpn": "手",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "HAT",
       "jpn": "帽子",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "HEAD",
       "jpn": "頭",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "HEART",
       "jpn": "心臓・心",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "HOOK",
       "jpn": "フック",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "HORN",
       "jpn": "角",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "HORSE",
       "jpn": "馬",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "HOSPITAL",
       "jpn": "病院",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "HOUSE",
       "jpn": "家",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "ISLAND",
       "jpn": "島",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "JEWEL",
       "jpn": "宝石",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "KETTLE",
       "jpn": "やかん",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "KEY",
       "jpn": "鍵",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "KNEE",
       "jpn": "膝",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "KNIFE",
       "jpn": "ナイフ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "KNOT",
       "jpn": "結び目",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "LEAF",
       "jpn": "葉",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "LEG",
       "jpn": "脚",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "LIBRARY",
       "jpn": "図書館",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "LINE",
       "jpn": "線",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "LIP",
       "jpn": "唇",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "LOCK",
       "jpn": "錠",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "MAP",
       "jpn": "地図",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "MATCH",
       "jpn": "マッチ・試合",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "MONKEY",
       "jpn": "サル",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "MOON",
       "jpn": "月",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "MOUTH",
       "jpn": "口",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "MUSCLE",
       "jpn": "筋肉",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "NAIL",
       "jpn": "爪・釘",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "NECK",
       "jpn": "首",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "NEEDLE",
       "jpn": "針",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "NERVE",
       "jpn": "神経",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "NET",
       "jpn": "網",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "NOSE",
       "jpn": "鼻",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "NUT",
       "jpn": "木の実・ナット",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "OFFICE",
       "jpn": "事務所",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "ORANGE",
       "jpn": "オレンジ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "OVEN",
       "jpn": "オーブン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "PARCEL",
       "jpn": "小包",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "PEN",
       "jpn": "ペン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "PENCIL",
       "jpn": "鉛筆",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "PICTURE",
       "jpn": "絵・写真",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "PIG",
       "jpn": "豚",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "PIN",
       "jpn": "ピン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "PIPE",
       "jpn": "管・パイプ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "PLANE",
       "jpn": "飛行機・平面",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "PLATE",
       "jpn": "皿",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "PLOW",
       "jpn": "鋤",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "POCKET",
       "jpn": "ポケット",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "POT",
       "jpn": "鍋・壺",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "POTATO",
       "jpn": "じゃがいも",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "PRISON",
       "jpn": "刑務所",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "PUMP",
       "jpn": "ポンプ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "RAIL",
       "jpn": "レール",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "RAT",
       "jpn": "ネズミ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "RECEIPT",
       "jpn": "領収書",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "RING",
       "jpn": "指輪・輪",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "ROD",
       "jpn": "棒",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "ROOF",
       "jpn": "屋根",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "ROOT",
       "jpn": "根",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "SAIL",
       "jpn": "帆",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "SCHOOL",
       "jpn": "学校",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "SCISSORS",
       "jpn": "はさみ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "SCREW",
       "jpn": "ねじ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "SEED",
       "jpn": "種",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "SHEEP",
       "jpn": "羊",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "SHELF",
       "jpn": "棚",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "SHIP",
       "jpn": "船",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "SHIRT",
       "jpn": "シャツ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "SHOE",
       "jpn": "靴",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "SKIN",
       "jpn": "皮膚",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "SKIRT",
       "jpn": "スカート",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "SNAKE",
       "jpn": "ヘビ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "SOCK",
       "jpn": "靴下",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "SPADE",
       "jpn": "シャベル",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "SPONGE",
       "jpn": "スポンジ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "SPOON",
       "jpn": "スプーン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "SPRING",
       "jpn": "春・泉・ばね",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "SQUARE",
       "jpn": "四角・広場",
       "pos": "noun",
       "group": "picturable",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "STAMP",
       "jpn": "切手・スタンプ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "STAR",
       "jpn": "星",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "STATION",
       "jpn": "駅",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "STEM",
       "jpn": "茎",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "STICK",
       "jpn": "棒",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "STOCKING",
       "jpn": "ストッキング",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "STOMACH",
       "jpn": "胃・腹",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "STORE",
       "jpn": "店",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "STREET",
       "jpn": "通り",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "SUN",
       "jpn": "太陽",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "TABLE",
       "jpn": "テーブル・表",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "TAIL",
       "jpn": "尾",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "THREAD",
       "jpn": "糸",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "THROAT",
       "jpn": "喉",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "THUMB",
       "jpn": "親指",
       "pos": "noun",
       "group": "picturable",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "TICKET",
       "jpn": "切符",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "TOE",
       "jpn": "足の指",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "TONGUE",
       "jpn": "舌",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "TOOTH",
       "jpn": "歯",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 2,
+      "dungeon": "basic5"
     },
     {
       "word": "TOWN",
       "jpn": "町",
       "pos": "noun",
       "group": "picturable",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "TRAIN",
       "jpn": "列車",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "TRAY",
       "jpn": "盆",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "TREE",
       "jpn": "木",
       "pos": "noun",
       "group": "picturable",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "TROUSERS",
       "jpn": "ズボン",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "UMBRELLA",
       "jpn": "傘",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "WALL",
       "jpn": "壁",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "WATCH",
       "jpn": "腕時計",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "WHEEL",
       "jpn": "車輪",
       "pos": "noun",
       "group": "picturable",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "WHIP",
       "jpn": "鞭",
       "pos": "noun",
       "group": "picturable",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "WHISTLE",
       "jpn": "笛",
       "pos": "noun",
       "group": "picturable",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "WINDOW",
       "jpn": "窓",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 3,
+      "dungeon": "basic4"
     },
     {
       "word": "WING",
       "jpn": "翼",
       "pos": "noun",
       "group": "picturable",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "WIRE",
       "jpn": "針金",
       "pos": "noun",
       "group": "picturable",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "WORM",
       "jpn": "虫・ミミズ",
       "pos": "noun",
       "group": "picturable",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "ABLE",
       "jpn": "できる",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "ACID",
       "jpn": "酸っぱい・酸",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "ANGRY",
       "jpn": "怒った",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "AUTOMATIC",
       "jpn": "自動の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "BEAUTIFUL",
       "jpn": "美しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "BLACK",
       "jpn": "黒い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "BOILING",
       "jpn": "沸騰した",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "BRIGHT",
       "jpn": "明るい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "BROKEN",
       "jpn": "壊れた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 4,
+      "dungeon": "basic1"
     },
     {
       "word": "BROWN",
       "jpn": "茶色の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "CHEAP",
       "jpn": "安い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "CHEMICAL",
       "jpn": "化学の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "CHIEF",
       "jpn": "主な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "CLEAN",
       "jpn": "きれいな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "CLEAR",
       "jpn": "明らかな・澄んだ",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "COMMON",
       "jpn": "共通の・普通の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "COMPLEX",
       "jpn": "複雑な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "CONSCIOUS",
       "jpn": "意識のある",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "CUT",
       "jpn": "切れた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "DEEP",
       "jpn": "深い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "DEPENDENT",
       "jpn": "依存した",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 2,
+      "dungeon": "basic3"
     },
     {
       "word": "EARLY",
       "jpn": "早い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "ELASTIC",
       "jpn": "弾力のある",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "ELECTRIC",
       "jpn": "電気の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "EQUAL",
       "jpn": "等しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "FAT",
       "jpn": "太った",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "FERTILE",
       "jpn": "肥えた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "FIRST",
       "jpn": "最初の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "FIXED",
       "jpn": "固定した",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "FLAT",
       "jpn": "平らな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "FREE",
       "jpn": "自由な・無料の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "FREQUENT",
       "jpn": "頻繁な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "FULL",
       "jpn": "いっぱいの",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "GENERAL",
       "jpn": "一般の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "GOOD",
       "jpn": "良い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 3,
+      "dungeon": "basic2"
     },
     {
       "word": "GREAT",
       "jpn": "偉大な・大きな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "GRAY",
       "jpn": "灰色の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "HANGING",
       "jpn": "ぶら下がった",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "HAPPY",
       "jpn": "幸せな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 4,
+      "dungeon": "basic5"
     },
     {
       "word": "HARD",
       "jpn": "硬い・難しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "HEALTHY",
       "jpn": "健康な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 9,
+      "dungeon": "basic2"
     },
     {
       "word": "HIGH",
       "jpn": "高い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "HOLLOW",
       "jpn": "空洞の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "IMPORTANT",
       "jpn": "重要な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "KIND",
       "jpn": "親切な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 8,
+      "dungeon": "basic3"
     },
     {
       "word": "LIKE",
       "jpn": "似た",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "LIVING",
       "jpn": "生きている",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "LONG",
       "jpn": "長い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "MALE",
       "jpn": "男性の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "MARRIED",
       "jpn": "結婚した",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "MATERIAL",
       "jpn": "物質的な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "MEDICAL",
       "jpn": "医療の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "MILITARY",
       "jpn": "軍の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "NATURAL",
       "jpn": "自然な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "NECESSARY",
       "jpn": "必要な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "NEW",
       "jpn": "新しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "NORMAL",
       "jpn": "普通の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "OPEN",
       "jpn": "開いた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "PARALLEL",
       "jpn": "平行な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "PAST",
       "jpn": "過去の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "PHYSICAL",
       "jpn": "身体の・物理の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "POLITICAL",
       "jpn": "政治の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "POOR",
       "jpn": "貧しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "POSSIBLE",
       "jpn": "可能な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "PRESENT",
       "jpn": "現在の・出席した",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "PRIVATE",
       "jpn": "私的な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "PROBABLE",
       "jpn": "ありそうな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "QUICK",
       "jpn": "速い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 6,
+      "dungeon": "basic3"
     },
     {
       "word": "QUIET",
       "jpn": "静かな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "READY",
       "jpn": "準備できた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "RED",
       "jpn": "赤い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "REGULAR",
       "jpn": "規則正しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "RESPONSIBLE",
       "jpn": "責任のある",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "RIGHT",
       "jpn": "正しい・右の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "ROUND",
       "jpn": "丸い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "SAME",
       "jpn": "同じ",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "SECOND",
       "jpn": "2番目の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "SEPARATE",
       "jpn": "別々の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 4,
+      "dungeon": "basic3"
     },
     {
       "word": "SERIOUS",
       "jpn": "真剣な・深刻な",
       "pos": "adjective",
       "group": "quality",
-      "tier": 1
+      "tier": 7,
+      "dungeon": "basic1"
     },
     {
       "word": "SHARP",
       "jpn": "鋭い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 6,
+      "dungeon": "basic4"
     },
     {
       "word": "SMOOTH",
       "jpn": "滑らかな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "STICKY",
       "jpn": "べたつく",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "STIFF",
       "jpn": "硬い・堅い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "STRAIGHT",
       "jpn": "まっすぐな",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 7,
+      "dungeon": "basic5"
     },
     {
       "word": "STRONG",
       "jpn": "強い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "SUDDEN",
       "jpn": "突然の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 5,
+      "dungeon": "basic3"
     },
     {
       "word": "SWEET",
       "jpn": "甘い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 8,
+      "dungeon": "basic2"
     },
     {
       "word": "TALL",
       "jpn": "背が高い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "THICK",
       "jpn": "厚い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "TIGHT",
       "jpn": "きつい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 10,
+      "dungeon": "basic2"
     },
     {
       "word": "TIRED",
       "jpn": "疲れた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 9
+      "tier": 5,
+      "dungeon": "basic5"
     },
     {
       "word": "TRUE",
       "jpn": "本当の",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "VIOLENT",
       "jpn": "激しい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 2
+      "tier": 2,
+      "dungeon": "basic2"
     },
     {
       "word": "WAITING",
       "jpn": "待っている",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "WARM",
       "jpn": "暖かい",
       "pos": "adjective",
       "group": "quality",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "WET",
       "jpn": "濡れた",
       "pos": "adjective",
       "group": "quality",
-      "tier": 3
+      "tier": 6,
+      "dungeon": "basic2"
     },
     {
       "word": "WIDE",
       "jpn": "広い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 5
+      "tier": 9,
+      "dungeon": "basic3"
     },
     {
       "word": "WISE",
       "jpn": "賢い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "YELLOW",
       "jpn": "黄色い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 4
+      "tier": 1,
+      "dungeon": "basic3"
     },
     {
       "word": "YOUNG",
       "jpn": "若い",
       "pos": "adjective",
       "group": "quality",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "AWAKE",
       "jpn": "目覚めた",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "BAD",
       "jpn": "悪い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "BENT",
       "jpn": "曲がった",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "BITTER",
       "jpn": "苦い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "BLUE",
       "jpn": "青い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "CERTAIN",
       "jpn": "確かな",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 10
+      "tier": 10,
+      "dungeon": "basic5"
     },
     {
       "word": "COLD",
       "jpn": "冷たい・寒い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 1,
+      "dungeon": "basic2"
     },
     {
       "word": "COMPLETE",
       "jpn": "完全な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 5,
+      "dungeon": "basic1"
     },
     {
       "word": "CRUEL",
       "jpn": "残酷な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "DARK",
       "jpn": "暗い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "DEAD",
       "jpn": "死んだ",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "DEAR",
       "jpn": "親愛なる・高価な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 9,
+      "dungeon": "basic1"
     },
     {
       "word": "DELICATE",
       "jpn": "繊細な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 9,
+      "dungeon": "basic4"
     },
     {
       "word": "DIFFERENT",
       "jpn": "異なる",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "DIRTY",
       "jpn": "汚い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "DRY",
       "jpn": "乾いた",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "FALSE",
       "jpn": "偽の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "FEEBLE",
       "jpn": "弱々しい",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 8,
+      "dungeon": "basic4"
     },
     {
       "word": "FEMALE",
       "jpn": "女性の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 9
+      "tier": 3,
+      "dungeon": "basic5"
     },
     {
       "word": "FOOLISH",
       "jpn": "愚かな",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 4
+      "tier": 3,
+      "dungeon": "basic3"
     },
     {
       "word": "FUTURE",
       "jpn": "未来の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "GREEN",
       "jpn": "緑の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 1,
+      "dungeon": "basic1"
     },
     {
       "word": "ILL",
       "jpn": "病気の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "LAST",
       "jpn": "最後の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "LATE",
       "jpn": "遅い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "LEFT",
       "jpn": "左の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 10
+      "tier": 9,
+      "dungeon": "basic5"
     },
     {
       "word": "LOOSE",
       "jpn": "緩い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "LOUD",
       "jpn": "うるさい",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 4,
+      "dungeon": "basic2"
     },
     {
       "word": "LOW",
       "jpn": "低い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 8,
+      "dungeon": "basic1"
     },
     {
       "word": "MIXED",
       "jpn": "混ざった",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "NARROW",
       "jpn": "狭い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 10
+      "tier": 8,
+      "dungeon": "basic5"
     },
     {
       "word": "OLD",
       "jpn": "古い・年老いた",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 2,
+      "dungeon": "basic4"
     },
     {
       "word": "OPPOSITE",
       "jpn": "反対の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 7,
+      "dungeon": "basic4"
     },
     {
       "word": "PUBLIC",
       "jpn": "公共の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 7
+      "tier": 5,
+      "dungeon": "basic4"
     },
     {
       "word": "ROUGH",
       "jpn": "粗い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     },
     {
       "word": "SAD",
       "jpn": "悲しい",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 9
+      "tier": 6,
+      "dungeon": "basic5"
     },
     {
       "word": "SAFE",
       "jpn": "安全な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 3,
+      "dungeon": "basic1"
     },
     {
       "word": "SECRET",
       "jpn": "秘密の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "SHORT",
       "jpn": "短い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 8
+      "tier": 10,
+      "dungeon": "basic4"
     },
     {
       "word": "SHUT",
       "jpn": "閉じた",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 2
+      "tier": 10,
+      "dungeon": "basic1"
     },
     {
       "word": "SIMPLE",
       "jpn": "単純な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 2,
+      "dungeon": "basic1"
     },
     {
       "word": "SLOW",
       "jpn": "遅い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 3
+      "tier": 7,
+      "dungeon": "basic2"
     },
     {
       "word": "SMALL",
       "jpn": "小さい",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "SOFT",
       "jpn": "柔らかい",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 4,
+      "dungeon": "basic4"
     },
     {
       "word": "SOLID",
       "jpn": "固体の",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 5
+      "tier": 10,
+      "dungeon": "basic3"
     },
     {
       "word": "SPECIAL",
       "jpn": "特別な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 3
+      "tier": 5,
+      "dungeon": "basic2"
     },
     {
       "word": "STRANGE",
       "jpn": "奇妙な",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 8
+      "tier": 1,
+      "dungeon": "basic5"
     },
     {
       "word": "THIN",
       "jpn": "薄い・細い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 1
+      "tier": 6,
+      "dungeon": "basic1"
     },
     {
       "word": "WHITE",
       "jpn": "白い",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 5
+      "tier": 7,
+      "dungeon": "basic3"
     },
     {
       "word": "WRONG",
       "jpn": "間違った",
       "pos": "adjective",
       "group": "opposite",
-      "tier": 6
+      "tier": 1,
+      "dungeon": "basic4"
     }
   ],
   "dungeons": [
     {
-      "id": "basic",
-      "name": "Basic English",
-      "desc": "基礎英単語750",
+      "id": "basic1",
+      "name": "Basic English I",
+      "desc": "出題100語",
       "maxFloors": 10,
-      "tiered": true,
       "questionsPerFloor": 10,
       "finalFloorQuestions": 20
+    },
+    {
+      "id": "basic2",
+      "name": "Basic English II",
+      "desc": "出題125語",
+      "maxFloors": 10,
+      "questionsPerFloor": 10,
+      "finalFloorQuestions": 20,
+      "unlockAfter": "basic1"
+    },
+    {
+      "id": "basic3",
+      "name": "Basic English III",
+      "desc": "出題150語",
+      "maxFloors": 10,
+      "questionsPerFloor": 10,
+      "finalFloorQuestions": 20,
+      "unlockAfter": "basic2"
+    },
+    {
+      "id": "basic4",
+      "name": "Basic English IV",
+      "desc": "出題175語",
+      "maxFloors": 10,
+      "questionsPerFloor": 10,
+      "finalFloorQuestions": 20,
+      "unlockAfter": "basic3"
+    },
+    {
+      "id": "basic5",
+      "name": "Basic English V",
+      "desc": "出題200語",
+      "maxFloors": 10,
+      "questionsPerFloor": 10,
+      "finalFloorQuestions": 20,
+      "unlockAfter": "basic4"
     }
   ]
 }
