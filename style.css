@@ -263,3 +263,37 @@ body {
     cursor: pointer;
     margin-top: 0.5rem;
 }
+
+.btn-book {
+    position: absolute;
+    left: 0;
+    background: transparent;
+    border: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+    padding: 0.25rem;
+}
+
+.collection-list {
+    text-align: left;
+    max-height: 62vh;
+    overflow-y: auto;
+    margin-bottom: 0.5rem;
+    padding: 0 0.25rem;
+}
+
+.collection-section {
+    color: #fbbf24;
+    font-family: serif;
+    font-weight: bold;
+    margin: 0.9rem 0 0.4rem;
+    border-bottom: 1px solid #444;
+    padding-bottom: 0.2rem;
+}
+
+.collection-word {
+    padding: 0.25rem 0;
+    font-size: 1rem;
+}
+
+.collection-word .jpn { color: #9ca3af; font-size: 0.9rem; }

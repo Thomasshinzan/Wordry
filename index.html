@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wordry</title>
-    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
     <!-- スタート画面（街・ダンジョン選択） -->
     <div id="start-screen" class="container">
         <div class="title-row">
+            <button id="btn-collection" class="btn-book" aria-label="単語集">📖</button>
             <h1 class="title">Wordry</h1>
             <button id="btn-settings" class="btn-gear" aria-label="設定">⚙</button>
         </div>
@@ -32,6 +33,13 @@
         <p class="start-desc">開始階層を選択せよ</p>
         <div id="floor-list" class="floor-list"></div>
         <button id="btn-floor-back" class="btn-back">戻る</button>
+    </div>
+
+    <!-- 単語集画面 -->
+    <div id="collection-screen" class="container hidden">
+        <h1 class="title">単語集 <span id="collection-count" style="font-size:1rem;"></span></h1>
+        <div id="collection-list" class="collection-list"></div>
+        <button id="btn-collection-back" class="btn-back">戻る</button>
     </div>
 
     <!-- 設定画面 -->
@@ -74,6 +82,6 @@
         <button id="action-btn" class="btn-action hidden"></button>
     </div>
 
-    <script src="script.js?v=10"></script>
+    <script src="script.js?v=11"></script>
 </body>
 </html>

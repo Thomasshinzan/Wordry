@@ -59,6 +59,8 @@ let currentQuestion = 1;
 let isBattleActive = false;
 let clearedDungeons = [];
 let dungeonProgress = {}; // { dungeonId: { bestReached, bestCleared } }
+let foundWords = []; // 見つけた単語（討伐成功＋敗北時に正解を見たもの）
+let allWords = [];
 
 // ==========================================
 // DOM要素
@@ -100,7 +102,8 @@ function saveGame() {
         maxHP: maxHP,
         maxMP: maxMP,
         clearedDungeons: clearedDungeons,
-        dungeonProgress: dungeonProgress
+        dungeonProgress: dungeonProgress,
+        foundWords: foundWords
     };
     localStorage.setItem("wordry_save", JSON.stringify(saveData));
 }
@@ -115,6 +118,7 @@ function loadGame() {
         maxMP = saveData.maxMP || 3;
         clearedDungeons = saveData.clearedDungeons || [];
         dungeonProgress = saveData.dungeonProgress || {};
+        foundWords = saveData.foundWords || [];
     }
 }
 
@@ -127,6 +131,7 @@ btnResetSave.addEventListener("click", () => {
         maxMP = 3;
         clearedDungeons = [];
         dungeonProgress = {};
+        foundWords = [];
         updateTownStatus();
         setupStartScreen();
         alert("データを初期化しました。");
@@ -138,10 +143,11 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=10");
+        const response = await fetch("words.json?v=11");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
+        allWords = rawData.words;
         // 単語マスター（Basic English 750語）から、ダンジョン定義の条件でプールを作る
         for (const def of rawData.dungeons) {
             const pool = rawData.words.filter(w =>
@@ -269,6 +275,51 @@ document.getElementById("btn-settings").addEventListener("click", () => {
 
 document.getElementById("btn-settings-back").addEventListener("click", () => {
     settingsScreen.classList.add("hidden");
+    startScreen.classList.remove("hidden");
+});
+
+// ==========================================
+// 単語集
+// ==========================================
+function recordFoundWord(word) {
+    if (!foundWords.includes(word)) {
+        foundWords.push(word);
+        saveGame();
+    }
+}
+
+const collectionScreen = document.getElementById("collection-screen");
+
+document.getElementById("btn-collection").addEventListener("click", () => {
+    const list = document.getElementById("collection-list");
+    document.getElementById("collection-count").textContent = `(${foundWords.length}/${allWords.length})`;
+    list.innerHTML = "";
+    if (foundWords.length === 0) {
+        list.innerHTML = `<p style="color:#9ca3af;">まだ見つけた単語はない。</p>`;
+    }
+    for (const key in dungeons) {
+        const dungeon = dungeons[key];
+        const found = dungeon.words
+            .filter(w => foundWords.includes(w.word))
+            .sort((a, b) => (a.tier - b.tier) || a.word.localeCompare(b.word));
+        if (found.length === 0) continue;
+        const header = document.createElement("div");
+        header.className = "collection-section";
+        header.textContent = `${dungeon.name} (${found.length}/${dungeon.words.length})`;
+        list.appendChild(header);
+        for (const w of found) {
+            const row = document.createElement("div");
+            row.className = "collection-word";
+            row.innerHTML = `${w.word} <span class="jpn">${w.jpn}</span>`;
+            list.appendChild(row);
+        }
+    }
+    startScreen.classList.add("hidden");
+    collectionScreen.classList.remove("hidden");
+});
+
+document.getElementById("btn-collection-back").addEventListener("click", () => {
+    collectionScreen.classList.add("hidden");
     startScreen.classList.remove("hidden");
 });
 
@@ -451,6 +502,7 @@ function checkWinLoss() {
     
     if (hasWon) {
         isBattleActive = false;
+        recordFoundWord(currentWord);
         const gainedEXP = currentWord.replace(/ /g, "").length; // 経験値は単語の文字数
         playerEXP += gainedEXP;
         const jpnText = currentJpn ? `（${currentJpn}）` : "";
@@ -496,6 +548,7 @@ function checkWinLoss() {
 
     } else if (playerHP <= 0) {
         isBattleActive = false;
+        recordFoundWord(currentWord);
         addLog(`HPが0になった...。`, "defeat");
         const jpnText = currentJpn ? `（${currentJpn}）` : "";
         addLog(`目の前が真っ暗になった。正解: ${currentWord} ${jpnText}`, "defeat");
