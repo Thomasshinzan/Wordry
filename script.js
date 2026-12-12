@@ -25,7 +25,7 @@ class Dungeon {
     }
 
     getClearBonus() {
-        return this.maxFloors * 5; // 踏破ボーナスは階層×5（周回効率の逆転防止）
+        return this.maxFloors * 2; // 踏破ボーナスは階層×2
     }
 }
 
@@ -117,7 +117,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=2");
+        const response = await fetch("words.json?v=3");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -178,10 +178,10 @@ function initKeyboard() {
 function checkLevelUp() {
     let oldLevel = playerLevel;
 
-    if (playerEXP >= 100) playerLevel = 5;
-    else if (playerEXP >= 60) playerLevel = 4;
-    else if (playerEXP >= 30) playerLevel = 3;
-    else if (playerEXP >= 10) playerLevel = 2;
+    if (playerEXP >= 240) playerLevel = 5;
+    else if (playerEXP >= 140) playerLevel = 4;
+    else if (playerEXP >= 70) playerLevel = 3;
+    else if (playerEXP >= 25) playerLevel = 2;
     else playerLevel = 1;
 
     if (playerLevel > oldLevel) {
@@ -367,10 +367,11 @@ function checkWinLoss() {
     
     if (hasWon) {
         isBattleActive = false;
-        playerEXP += 1;
+        const gainedEXP = currentWord.replace(/ /g, "").length; // 経験値は単語の文字数
+        playerEXP += gainedEXP;
         const jpnText = currentJpn ? `（${currentJpn}）` : "";
         addLog(`真の名『${currentWord}』${jpnText}を暴いた！`, "victory");
-        addLog(`モンスターを討伐した！ (EXP+1)`, "victory");
+        addLog(`モンスターを討伐した！ (EXP+${gainedEXP})`, "victory");
         
         checkLevelUp();
         disableAllButtons();
