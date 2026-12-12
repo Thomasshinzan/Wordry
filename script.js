@@ -127,7 +127,7 @@ btnResetSave.addEventListener("click", () => {
 // ==========================================
 async function loadWordsAndStart() {
     try {
-        const response = await fetch("words.json?v=5");
+        const response = await fetch("words.json?v=6");
         if (!response.ok) throw new Error("Network response was not ok");
         const rawData = await response.json();
 
@@ -305,7 +305,7 @@ function startBattle() {
     guessedLetters = [];
 
     floorDisplay.textContent = currentBattle;
-    questionDisplay.textContent = `(${currentQuestion}/${currentDungeon.getQuestionCount(currentBattle)})`;
+    if (questionDisplay) questionDisplay.textContent = `(${currentQuestion}/${currentDungeon.getQuestionCount(currentBattle)})`;
     actionBtn.classList.add("hidden");
 
     addLog(`--- B${currentBattle}F ${currentQuestion}/${currentDungeon.getQuestionCount(currentBattle)} ---`, "system");
